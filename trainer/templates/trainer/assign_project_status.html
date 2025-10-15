@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Assign Project Status{% endblock %}
+{% block content %}
+<div class="container py-4">
+    <h2>Assign Project Status (Weekly Calls)</h2>
+
+    <div class="row">
+        <!-- Manual Form -->
+        <div class="col-md-6">
+            <h4>Manual Entry</h4>
+            <form method="POST">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <button type="submit" class="btn btn-primary">Assign</button>
+            </form>
+        </div>
+
+        <!-- CSV Upload -->
+        <div class="col-md-6">
+            <h4>Upload CSV</h4>
+            <form method="POST" enctype="multipart/form-data">
+                {% csrf_token %}
+                <input type="file" name="csv_file" accept=".csv" class="form-control mb-3" required>
+                <textarea class="form-control" rows="5" readonly>
+CSV Format:
+date,trainer_code,meeting_link,account,password
+2025-07-20,john_doe,https://zoom.us/j/abc123,zoom_account1,abcd123
+                </textarea>
+                <button type="submit" class="btn btn-success mt-2">Upload CSV</button>
+            </form>
+        </div>
+    </div>
+
+    {% if messages %}
+    <div class="mt-4">
+        {% for message in messages %}
+        <div class="alert alert-{{ message.tags }}">{{ message }}</div>
+        {% endfor %}
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

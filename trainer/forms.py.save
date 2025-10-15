@@ -1,0 +1,60 @@
+from django import forms
+from trainer.models import Trainer,Task,YoutubeRecordings,OfficeTimes,MockInterviewSlot,TrainerSessionFeedback,DoubtSession,ProjectStatusAssignment
+from batch.models import Batch
+
+TIME_SLOTS = [(f"{h:02}:{m:02}", f"{h:02}:{m:02}") for h in range(10, 19) for m in (0, 30)]
+
+# Task Form
+class TaskForm(forms.ModelForm):
+    class Meta:
+        model = Task
+        fields = ['trainer', 'task_type', 'task', 'expected_duration', 'assignment_date', 'status']
+
+    # Set 'status' field to be required or optional based on your needs
+    status = forms.CharField(required=False)
+
+# YoutubeRecording Form
+class YoutubeRecordingForm(forms.ModelForm):
+    class Meta:
+        model = YoutubeRecordings
+        fields = ['trainer', 'topic', 'assignment_date', 'recording_link', 'expected_end_date', 'submission_date', 'remarks', 'upload_status', 'submission_status']
+
+    # 'upload_status' and 'submission_status' fields are optional in the form
+    upload_status = forms.ChoiceField(choices=YoutubeRecordings._meta.get_field('upload_status').choices, required=False)
+    submission_status = forms.CharField(required=False)
+
+#mock interview slots
+class SlotInputForm(forms.Form):
+    day = forms.DateField(widget=forms.DateInput(attrs={'type':'date'}),label='Date')
+    time = forms.ChoiceField(choices=TIME_SLOTS)
+
+#batch report
+class TrainerSessionFeedbackForm(forms.ModelForm):
+    course_event = forms.ChoiceField(choices=[])
+    class Meta:
+        model = TrainerSessionFeedback
+        fields = ['course_event', 'on_time', 'attendees', 'low_ratings']
+
+    def __init__(self, trainer, *args, **kwargs):
+        valid_batches = kwargs.pop('course_event_choices',None)
+        super().__init__(*args, **kwargs)
+        if valid_batches is not None:
+            self.fields['course_event'].choices = valid_batches
+from django import forms
+from .models import DoubtSession
+
+class DoubtSessionTrainerForm(forms.ModelForm):
+    class Meta:
+        model = DoubtSession
+        fields = ['participants', 'remarks']
+
+class CSVUploadForm(forms.Form):
+    file = forms.FileField()
+
+class ManualDoubtSessionForm(forms.ModelForm):
+    subject_choices = [('cds','CDS'),('cde','CDE'),('icoe','ICOE'),('others','Others'),]
+    subject = forms.ChoiceField(choices=subject_choices)
+    date = forms.DateField
+    class Meta:
+        model = DoubtSession
+        fields = ['trainer', 'subject', 'date', 'timing', 'zoom_link', 'zoom_id']

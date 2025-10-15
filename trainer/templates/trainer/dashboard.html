@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="mb-4">Welcome to Trainer Platform Dashboard</h1>
+
+    <div class="row g-4">
+        {% if is_admin %}
+        <div class="col-md-4">
+            <a href="/trainer/add_task/" class="text-decoration-none">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Tasks</h5>
+                        <p class="card-text">Manage and assign tasks (Admins only)</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+        {% endif %}
+
+        <div class="col-md-4">
+            <a href="/trainer/user_panel/" class="text-decoration-none">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Your Batches</h5>
+                        <p class="card-text">View assigned batches</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a href="/trainer/update_office_times/admin/" class="text-decoration-none">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Office Times</h5>
+                        <p class="card-text">Update your office login/logout times</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a href="/zoom/" class="text-decoration-none">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Zoom Polls</h5>
+                        <p class="card-text">Download webinar polls</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a href="/evaluation/" class="text-decoration-none">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Evaluation</h5>
+                        <p class="card-text">Analyze submitted codes and models</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

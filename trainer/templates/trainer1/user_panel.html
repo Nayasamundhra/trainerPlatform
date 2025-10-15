@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Assigned Batches</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #2196F3;
+      color: white;
+      padding: 1em;
+      text-align: center;
+    }
+    table {
+      width: 80%;
+      margin: 2em auto;
+      border-collapse: collapse;
+      background-color: white;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #2196F3;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+    tr:hover {
+      background-color: #ddd;
+    }
+    footer {
+      text-align: center;
+      padding: 1em;
+      background-color: #f1f1f1;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+    a {
+      color: #2196F3;
+      text-decoration: none;
+    }
+    .button-container {
+            display: flex;
+            gap: 10px; /* Adds space between the buttons */
+        }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome {{ trainer }}</h1>
+  </header>
+ <div class="form-container">
+    <h2>Update Office Times</h2>
+    <!-- Office Times Form -->
+<form method="POST" action="{% url 'update_office_times' trainer_name=trainer %}">
+  {% csrf_token %}
+  <label for="login_time">Login Time:</label>
+  <input type="time" name="login_time" id="login_time" value="{{ office_times.login_time|time:"H:i" }}" required><br><br>
+
+  <label for="logout_time">Logout Time:</label>
+  <input type="time" name="logout_time" id="logout_time" value="{{ office_times.logout_time|time:"H:i" }}" required><br><br>
+
+  <label for="date">Date:</label>
+  <input type="date" name="date" id="date" value="{{ office_times.date|date:"Y-m-d" }}" required><br><br>
+
+  <button type="submit">Update Times</button>
+</form>
+
+  </div>
+
+
+
+  <div class="button-container">
+    <!-- Change Password Button -->
+    <form action="{% url 'admin:password_change' %}" method="get">
+        <button type="submit">Change Password</button>
+    </form>
+    <!-- Evaluation Button -->
+<!--    <form action="{% url 'index' %}" method="get"> 
+        <button type="submit">Go to Evaluation</button>
+    </form> -->
+        <!-- Assign Task Button -->
+        <form action="{% url 'add_task' %}" method="get">
+          <button type="submit">Assign Task</button>
+      </form>
+
+</div>
+  <main>
+    <table>
+      <thead>
+        <tr>
+          <th>Course-Event</th>
+          <th>Timing</th>
+          <th>Zoom-link</th>
+          <th>Zoom-id</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for batch in batches %}
+        <tr>
+          <td>{{ batch.course_event }}</td>
+          <td>{{ batch.timing }}</td>
+          <td>{{ batch.zoom_link }}</td>
+          <td>{{ batch.zoom_id }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="3">No assigned batches found</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+    <table>
+        <caption>Assigned Tasks</caption>
+        <thead>
+            <tr>
+                <th>Assigned_date</th>
+                <th>Task</th>
+                <th>Expected_duration</th>
+                <th> Remarks </th>
+                <th>Done</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for task in tasks %}
+            <tr>
+                <td class = 'Assigned_date'>{{ task.assignment_date }}</td>
+                <td class = 'task'>{{ task.task }}</td>
+                <td class = 'Expected_completion'>{{ task.expected_duration }}</td>
+                <td><input type="text" class="task-status" data-project-id="{{ task.task }}" placeholder="submission url"></td>
+
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <table>
+        <caption>Assigned Projects</caption>
+        <thead>
+            <tr>
+                <th>Project ID</th>
+                <th>Team id</th>
+                <th>Project Link</th>
+                <th> Remarks </th>
+                <th>Done</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for project in projects %}
+            <tr>
+                <td class = 'project-id'>{{ project.project_id }}</td>
+                <td class = 'team-id'>{{ project.team_id }}</td>
+                <td class = 'project-link'>{{ project.project_link }}</td>
+                <td><input type="text" class="project-remarks" data-project-id="{{ project.project_id }}" placeholder="Enter remarks"></td>
+                <td><input type="text" class="project-grade" data-project-id="{{ project.project_id }}" placeholder="Enter Grade"></td>
+                <td>
+    <input type="checkbox" class="project-checkbox" data-project-id="{{ project.project_id }}"
+           data-team-id="{{ task.topic }}"
+           data-project-link="{{ project.project_link }}">
+</td>
+
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <table>
+      <caption>Assigned Youtube Recordings</caption>
+      <thead>
+          <tr>
+              <th>Topic</th>
+              <th>Assigned date</th>
+              <th>Expected end date</th>
+              <th> Recording url </th>
+              <th>Done</th>
+          </tr>
+      </thead>
+      <tbody>
+          {% for recording in recordings %}
+          <tr>
+              <td class = 'topic'>{{ recording.topic }}</td>
+              <td class = 'assigned_date'>{{ recording.assignment_date }}</td>
+              <td class = 'expected_submission_date'>{{ recording.expected_end_date }}</td>
+              <td class='submission_url'>
+                <input type="url" name="submission_url" value="{{ recording.submission_url }}" placeholder="Enter URL">
+            </td>
+
+            <!-- Add Submission Status -->
+            <td class='submission_status'>
+                <select name="submission_status">
+                    <option value="pending" {% if recording.submission_status == 'pending' %}selected{% endif %}>Pending</option>
+                    <option value="submitted" {% if recording.submission_status == 'submitted' %}selected{% endif %}>Submitted</option>
+                    <option value="overdue" {% if recording.submission_status == 'overdue' %}selected{% endif %}>Overdue</option>
+                </select>
+            </td>
+
+          </tr>
+          {% endfor %}
+      </tbody>
+  </table>
+
+  </main>
+<script>
+    document.querySelectorAll('.project-checkbox').forEach(checkbox => {
+        checkbox.addEventListener('change', function() {
+            const projectId = this.dataset.projectId;
+            const isChecked = this.checked;
+
+            // Get the row associated with this checkbox
+            const row = this.closest('tr');
+
+            // Extract other project details from the row
+            const teamId = row.querySelector('.team-id').innerText;
+            const projectLink = row.querySelector('.project-link').innerText;
+            const remarkInput = row.querySelector('.project-remarks');
+            const remarks = remarkInput ? remarkInput.value : ""; // Get remarks text
+            const gradeInput =  row.querySelector('.project-grade'); 
+            const grade = gradeInput ? gradeInput.value : ""; //get grade
+
+
+            // Prepare data for sending
+            const data = {
+                project_id: projectId,
+                team_id: teamId,
+                project_link: projectLink,
+                checked: isChecked,
+                remarks: remarks,
+                grade : grade
+            };
+            console.log(data);
+
+            // Send data to Django backend
+            fetch('/update-project-status/', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'X-CSRFToken': '{{ csrf_token }}'  // CSRF token for security
+                },
+                body: JSON.stringify(data)
+            })
+            .then(response => response.json())
+            .then(data => console.log(data))
+            .catch(error => console.error('Error:', error));
+        });
+    });
+</script>
+
+
+</body>
+</html>

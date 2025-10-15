@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Assign Task{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1>Assign Task</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <div class="mb-3">
+            <label for="trainer_id" class="form-label">Trainer</label>
+            <select name="trainer_id" id="trainer_id" class="form-select" required>
+                {% for trainer in trainers %}
+                <option value="{{ trainer.id }}">{{ trainer.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label for="task_type" class="form-label">Task Type</label>
+            <input type="text" name="task_type" id="task_type" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="task" class="form-label">Task Description</label>
+            <textarea name="task" id="task" class="form-control" rows="3" required></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label for="expected_duration" class="form-label">Expected Duration (days)</label>
+            <input type="number" name="expected_duration" id="expected_duration" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="assignment_date" class="form-label">Assignment Date</label>
+            <input type="date" name="assignment_date" id="assignment_date" class="form-control" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Assign Task</button>
+    </form>
+</div>
+{% endblock %}
+

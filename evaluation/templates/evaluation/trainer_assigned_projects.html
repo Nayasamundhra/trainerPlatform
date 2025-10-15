@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-4">
+  <h2>Assigned Projects</h2>
+  {% if submissions %}
+  <table class="table table-bordered table-striped mt-3">
+    <thead class="table-primary">
+      <tr>
+        <th>Team ID</th>
+        <th>Project ID</th>
+        <th>Drive Link</th>
+        <th>Assigned At</th>
+        <th>Duration</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for s in submissions %}
+      <tr>
+        <td>{{ s.team_id }}</td>
+        <td>{{ s.project.project_code }}</td>
+        <td><a href="{{ s.drive_link }}" target="_blank">Open</a></td>
+        <td>{{ s.assigned_at|date:"Y-m-d H:i" }}</td>
+        <td>{{ s.duration }}</td>
+        <td>
+          <a href="/trainer/edit-review/{{ s.id }}/" class="btn btn-sm btn-primary">Edit / Send</a>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p>No assigned projects found.</p>
+  {% endif %}
+</div>
+{% endblock %}
+
+

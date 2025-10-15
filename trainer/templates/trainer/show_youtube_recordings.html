@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}Your Youtube Recordings{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1>Your Youtube Recordings</h1>
+
+    {% if recordings %}
+    <table class="table table-bordered">
+        <thead class="table-primary">
+            <tr>
+                <th>Topic</th>
+                <th>Assignment Date</th>
+                <th>Expected End Date</th>
+                <th>Submission Status</th>
+                <th>Recording Link</th>
+                <th>Update</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for recording in recordings %}
+            <tr>
+                <form method="POST">
+                    {% csrf_token %}
+                    <td>{{ recording.topic }}</td>
+                    <td>{{ recording.assignment_date }}</td>
+                    <td>{{ recording.expected_end_date }}</td>
+                    <td>
+                        <select name="submission_status" class="form-select">
+                            <option value="Pending" {% if recording.submission_status == "Pending" %}selected{% endif %}>Pending</option>
+                            <option value="Submitted" {% if recording.submission_status == "Submitted" %}selected{% endif %}>Submitted</option>
+                            <option value="Completed" {% if recording.submission_status == "Completed" %}selected{% endif %}>Completed</option>
+                        </select>
+                    </td>
+                    <td>
+                        <input type="url" name="recording_link" class="form-control"
+                            value="{{ recording.recording_link|default_if_none:'' }}"
+                            placeholder="https://youtube.com/your-video">
+                    </td>
+                    <td>
+                        <input type="hidden" name="recording_id" value="{{ recording.id }}">
+                        <button type="submit" class="btn btn-sm btn-primary">Update</button>
+                    </td>
+                </form>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p>No recordings assigned yet.</p>
+    {% endif %}
+</div>
+{% endblock %}

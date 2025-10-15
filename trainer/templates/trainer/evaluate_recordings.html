@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}Evaluate Recordings{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h2>Evaluate YouTube Recordings</h2>
+
+    <table class="table table-bordered table-striped">
+        <thead class="bg-primary text-white">
+            <tr>
+                <th>Trainer</th>
+                <th>Topic</th>
+                <th>Assignment Date</th>
+                <th>Expected End Date</th>
+                <th>Recording Link</th>
+                <th>Submission Date</th>
+                <th>Upload Status</th>
+                <th>Remarks</th>
+                <th>Update</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for rec in recordings %}
+            <tr>
+                <form method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="recording_id" value="{{ rec.id }}">
+                    <td>{{ rec.trainer.code_name }}</td>
+                    <td>{{ rec.topic }}</td>
+                    <td>{{ rec.assignment_date }}</td>
+                    <td>{{ rec.expected_end_date }}</td>
+                    <td>
+                        {% if rec.recording_link %}
+                            <a href="{{ rec.recording_link }}" target="_blank">View</a>
+                        {% else %}
+                            <span class="text-muted">No Link</span>
+                        {% endif %}
+                    </td>
+                    <td>{{ rec.submission_date|default:"—" }}</td>
+                    <td>
+                        <select name="upload_status" class="form-select form-select-sm">
+                            <option value="Review Pending" {% if rec.upload_status == "Review Pending" %}selected{% endif %}>Review Pending</option>
+                            <option value="RTU" {% if rec.upload_status == "RTU" %}selected{% endif %}>RTU</option>
+                            <option value="Rerecord" {% if rec.upload_status == "Rerecord" %}selected{% endif %}>Rerecord</option>
+                        </select>
+                    </td>
+                    <td>
+                        <textarea name="remarks" class="form-control form-control-sm" rows="2">{{ rec.remarks }}</textarea>
+                    </td>
+                    <td>
+                        <button type="submit" class="btn btn-sm btn-primary">Update</button>
+                    </td>
+                </form>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

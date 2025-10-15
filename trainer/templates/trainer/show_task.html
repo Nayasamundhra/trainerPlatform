@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Your Tasks{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1>Your Assigned Tasks</h1>
+
+    {% if tasks %}
+    <form method="POST">
+        {% csrf_token %}
+        <table class="table table-bordered">
+            <thead class="table-primary">
+                <tr>
+                    <th>Task Type</th>
+                    <th>Task</th>
+                    <th>Expected Duration (minutes)</th>
+                    <th>Assignment Date</th>
+                    <th>Status</th>
+                    <th>Update</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for task in tasks %}
+                <tr>
+                    <td>{{ task.task_type }}</td>
+                    <td>{{ task.task }}</td>
+                    <td>{{ task.expected_duration }}</td>
+                    <td>{{ task.assignment_date }}</td>
+                    <td>
+                        <select name="status" class="form-select">
+                            <option value="Inprogress" {% if task.status == "Inprogress" %}selected{% endif %}>Inprogress</option>
+                            <option value="Completed" {% if task.status == "Completed" %}selected{% endif %}>Completed</option>
+                            <option value="Pending" {% if task.status == "Pending" %}selected{% endif %}>Pending</option>
+                        </select>
+                    </td>
+                    <td>
+                        <input type="hidden" name="task_id" value="{{ task.id }}">
+                        <button type="submit" class="btn btn-sm btn-primary">Update</button>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </form>
+    {% else %}
+    <p>No tasks assigned yet.</p>
+    {% endif %}
+</div>
+{% endblock %}
+

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Your Assigned Batches{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-body">
+        <h1>Your Assigned Batches</h1>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Bundle Events</th>
+                    <th>Course Event</th>
+                    <th>Zoom Id</th>
+                    <th>Zoom link</th>
+                    <th>Feedback QR</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for batch in batches %}
+                <tr>
+                    <td>{{ batch.bundle_events }}</td>
+                    <td>{{ batch.course_event }}</td>
+                    <td>{{ batch.zoom_id }}</td>
+                    <td><a href="{{ batch.zoom_link }}" target="_blank">{{ batch.zoom_link }}</a></td>
+                    <td><a href="{% url 'qr_page' %}?bundle_event={{ batch.bundle_events }}&course_event={{ batch.course_event }}&trainer={{ trainer.code_name }}">View QR</a></td>                     
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}
+

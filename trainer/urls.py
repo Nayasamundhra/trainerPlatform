@@ -1,0 +1,36 @@
+from django.urls import path
+from trainer import views
+
+urlpatterns = [
+    path('home/',views.home,name='home'),
+    path('',views.user_panel , name='user_panel'),
+    path('add_task/',views.show_task, name = 'add_task'),
+    path('update-task-status/', views.update_task_status, name='update-task-status'),
+    path('update-recording-status/', views.update_recording_status, name='update-recording-status'),
+    path('update_office_times/<str:trainer_name>/', views.update_office_times, name='update_office_times'),
+    path("assign-task/", views.assign_task, name="assign_task"),
+    path("assign-youtube-recordings/", views.assign_youtube_recordings, name="assign_youtube_recordings"),
+    path("show-task/", views.show_task, name="show_task"),
+    path("show-youtube-recordings/", views.show_youtube_recordings, name="show_youtube_recordings"),
+    path("submit-mock-slots/",views.submit_mock_slots,name="submit_mock_slots"),
+    path("slot-summary/",views.slot_summary,name="slot_summary"),
+    path('submit-session-feedback/', views.submit_session_feedback, name='submit_session_feedback'),
+    path('feedback-summary/', views.feedback_summary, name='feedback_summary'),
+    path('export-slot-summary/', views.export_slot_summary_csv, name='export_slot_summary_csv'),
+    path('export-no-slots/', views.export_no_slots_csv, name='export_no_slots_csv'),
+    path('export-feedback-summary/', views.export_feedback_summary_csv, name='export_feedback_summary_csv'),
+    path('export-missing-feedbacks/', views.export_missing_feedbacks_csv, name='export_missing_feedbacks_csv'),
+    path('office-times-summary/', views.office_times_summary, name='office_times_summary'),
+    path('doubt-upload/', views.upload_doubt_sessions, name='upload_doubt_sessions'),
+    path('doubt-my-sessions/', views.trainer_doubt_sessions, name='trainer_doubt_sessions'),
+    path('evaluate-recordings/',views.evaluate_recordings,name='evaluate_recordings'),
+    path('assign-project-status/',views.assign_project_status,name='assign_project_status'),
+    path('fill-project-status/',views.fill_project_status,name='fill_project_status'),
+    path('doubt-clearing-summary/', views.doubt_clearing_summary, name='doubt_clearing_summary'),
+    path('project-status-summary/', views.project_status_summary, name='project_status_summary'),
+    path('pat-slot-summary/', views.pat_slot_summary, name='pat_slot_summary'),
+    path('redirect-after-login/', views.post_login_redirect, name='post_login_redirect'),
+    path('trainer/my-summary/', views.trainer_summary, name='trainer_summary'),
+    path("hr/attendance-summary/", views.hr_attendance_summary, name="hr_attendance_summary"),
+]
+

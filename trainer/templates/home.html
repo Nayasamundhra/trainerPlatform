@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="mb-4">Admin Dashboard</h1>
+
+    <!-- Filter Form -->
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Filter</button>
+    </form>
+
+    <h3 class="mt-5">Trainer Data Summary</h3>
+
+    <div style="max-height: 400px; overflow-y: scroll;">
+        <table class="table table-bordered">
+            <thead class="table-primary">
+                <tr>
+                    <th>Trainer</th>
+                    {% if task_type == "all_info" or task_type == "batches" %}
+                        <th>Number of Batches</th>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "recordings" %}
+                        <th>Pending Youtube Recordings</th>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "tasks" %}
+                        <th>Task Count</th>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "office_timings" %}
+                        <th>Office Timing Entries</th>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "mock_slots" %}
+                        <th>Mock Slots</th>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "project_status_calls" %}
+                        <th>Project Status Calls</th>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "doubt_clearings" %}
+                        <th>Doubt Clearings</th>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "batch_updates" %}
+                        <th>Batch Updates</th>
+                    {% endif %}
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in dashboard_data %}
+                <tr>
+                    <td>{{ row.trainer.name }}</td>
+                    {% if task_type == "all_info" or task_type == "batches" %}
+                        <td>{{ row.batch_count }}</td>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "recordings" %}
+                        <td>{{ row.pending_recordings }}</td>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "tasks" %}
+                        <td>{{ row.task_count }}</td>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "office_timings" %}
+                        <td>{{ row.office_times_count|default:"-" }}</td>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "mock_slots" %}
+                        <td>{{ row.mock_slots_count }}</td>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "project_status_calls" %}
+                        <td>{{ row.project_status_call_count }}</td>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "doubt_clearings" %}
+                        <td>{{ row.doubt_clearings_count }}</td>
+                    {% endif %}
+                    {% if task_type == "all_info" or task_type == "batch_updates" %}
+                        <td>{{ row.batch_updates_count }}</td>
+                    {% endif %}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    {% if task_type == "all_info" or task_type == "batches" %}
+        <h3 class="mt-5">Batch Distribution</h3>
+        <canvas id="batchChart" width="400" height="200"></canvas>
+    {% endif %}
+
+    {% if task_type == "all_info" or task_type == "recordings" %}
+        <h3 class="mt-5">Pending Recordings Distribution</h3>
+        <canvas id="recordingChart" width="400" height="200"></canvas>
+    {% endif %}
+</div>
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+{% if task_type == "all_info" or task_type == "batches" %}
+<script>
+const batchCtx = document.getElementById('batchChart')?.getContext('2d');
+if (batchCtx) {
+    new Chart(batchCtx, {
+        type: 'pie',
+        data: {
+            labels: {{ batch_chart_labels|safe }},
+            datasets: [{
+                label: 'Batches',
+                data: {{ batch_chart_data|safe }},
+                backgroundColor: ['#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF'],
+            }]
+        }
+    });
+}
+</script>
+{% endif %}
+
+{% if task_type == "all_info" or task_type == "recordings" %}
+<script>
+const recordingCtx = document.getElementById('recordingChart')?.getContext('2d');
+if (recordingCtx) {
+    new Chart(recordingCtx, {
+        type: 'pie',
+        data: {
+            labels: {{ recording_chart_labels|safe }},
+            datasets: [{
+                label: 'Pending Recordings',
+                data: {{ recording_chart_data|safe }},
+                backgroundColor: ['#FF9F40', '#FF6384', '#36A2EB', '#4BC0C0', '#9966FF'],
+            }]
+        }
+    });
+}
+</script>
+{% endif %}
+{% endblock %}
+{% endblock %}
+

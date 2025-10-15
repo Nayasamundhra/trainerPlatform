@@ -1,0 +1,43 @@
+
+{% extends 'base.html' %}
+{% block content %}
+<div class="card">
+    <div class="card-body">
+        <h2>Your Doubt Clearing Sessions</h2>
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Date</th>
+                    <th>Timing</th>
+                    <th>Zoom Link</th>
+                    <th>Zoom ID</th>
+                    <th>Password</th>
+                    <th>Participants</th>
+                    <th>Remarks</th>
+                    <th>Update</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for session in sessions %}
+                <tr>
+                    <form method="post">
+                        {% csrf_token %}
+                        <input type="hidden" name="session_id" value="{{ session.id }}">
+                        <td>{{ session.subject }}</td>
+                        <td>{{ session.date }}</td>
+                        <td>{{ session.timing }}</td>
+                        <td><a href="{{ session.zoom_link }}" target="_blank">Link</a></td>
+                        <td>{{ session.zoom_id }}</td>
+                        <td>{{ session.password }}</td>
+                        <td><input type="number" name="participants" value="{{ session.participants }}" class="form-control"></td>
+                        <td><input type="text" name="remarks" value="{{ session.remarks }}" class="form-control"></td>
+                        <td><button type="submit" class="btn btn-sm btn-primary">Save</button></td>
+                    </form>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,53 @@
+{# trainer/submit_session_feedback.html #}
+{% extends "base.html" %}
+{% block content %}
+<h2>Trainer Session Feedback</h2>
+<p><strong>Trainer:</strong> {{ trainer.name }} | <strong>Date:</strong> {{ selected_date }}</p>
+
+<form method="post" novalidate>
+  {% csrf_token %}
+
+  <div class="form-group mb-3">
+    {{ form.date.label_tag }}
+    {{ form.date }}
+    {% if form.date.errors %}<div class="text-danger">{{ form.date.errors }}</div>{% endif %}
+  </div>
+
+  <div class="form-group mb-3">
+    {{ form.course_event.label_tag }}
+    {{ form.course_event }}
+    {% if form.course_event.errors %}<div class="text-danger">{{ form.course_event.errors }}</div>{% endif %}
+  </div>
+
+  <div class="form-group mb-3">
+    {{ form.on_time.label_tag }}
+    {{ form.on_time }}
+    {% if form.on_time.errors %}<div class="text-danger">{{ form.on_time.errors }}</div>{% endif %}
+  </div>
+
+  <div class="form-group mb-3">
+    {{ form.attendees.label_tag }}
+    {{ form.attendees }}
+    {% if form.attendees.errors %}<div class="text-danger">{{ form.attendees.errors }}</div>{% endif %}
+  </div>
+
+  <div class="form-group mb-3">
+    {{ form.low_ratings.label_tag }}
+    {{ form.low_ratings }}
+    {% if form.low_ratings.errors %}<div class="text-danger">{{ form.low_ratings.errors }}</div>{% endif %}
+  </div>
+
+  <button type="submit" name="action" value="show_batches" class="btn btn-primary" formnovalidate>Show Batches</button>
+  <button type="submit" name="action" value="add_feedback" class="btn btn-primary">Add Feedback</button>
+</form>
+
+<h3>Submitted Feedbacks for {{ selected_date }}</h3>
+<textarea rows="10" cols="80" readonly>
+{% for entry in feedbacks %}
+- {{ entry.date }} | {{ entry.course_event }} | On Time: {{ entry.on_time }} | Attendees: {{ entry.attendees }} | Ratings <4: {{ entry.low_ratings }}
+{% empty %}
+(No feedbacks for this date.)
+{% endfor %}
+</textarea>
+{% endblock %}
+

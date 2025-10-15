@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aggregated Ratings</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Trainer Platform</a>
+            <div class="ms-auto">
+                <a href="{% url 'feedback_report' %}" class="btn btn-outline-light btn-sm">Back</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h2>Aggregated Ratings</h2>
+
+        <!-- Step 1: Aggregation + Trainer + Dates -->
+        <form method="get" class="row g-3 mb-4">
+            <div class="col-md-3">
+                <label class="form-label">Aggregation Type</label>
+                <select name="agg_type" class="form-select">
+                    <option value="average" {% if agg_type == "average" %}selected{% endif %}>Average</option>
+                    <option value="min" {% if agg_type == "min" %}selected{% endif %}>Min</option>
+                    <option value="max" {% if agg_type == "max" %}selected{% endif %}>Max</option>
+                    <option value="count" {% if agg_type == "count" %}selected{% endif %}>Count</option>
+                    <option value="count_lt_4" {% if agg_type == "count_lt_4" %}selected{% endif %}>Count of ratings &lt; 4</option>
+                </select>
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Trainer</label>
+                <select name="trainer" class="form-select">
+                    <option value="all" {% if trainer_id == "all" %}selected{% endif %}>All Trainers</option>
+                    {% for t in trainers %}
+                        <option value="{{ t.id }}" {% if trainer_id|default:"" == t.id|stringformat:"s" %}selected{% endif %}>
+                            {{ t }}
+                        </option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Start Date</label>
+                <input type="date" name="start_date" class="form-control" value="{{ start_date|date:'Y-m-d' }}">
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">End Date</label>
+                <input type="date" name="end_date" class="form-control" value="{{ end_date|date:'Y-m-d' }}">
+            </div>
+
+            <div class="col-md-12">
+                <button type="submit" name="action" value="show_courses" class="btn btn-primary">
+                    Show Courses
+                </button>
+            </div>
+        </form>
+
+        <!-- Step 2: Course selection (only visible after Show Courses) -->
+        {% if available_courses %}
+        <form method="get" class="row g-3 mb-4">
+            <!-- preserve earlier filters -->
+            <input type="hidden" name="agg_type" value="{{ agg_type }}">
+            <input type="hidden" name="trainer" value="{{ trainer_id }}">
+            <input type="hidden" name="start_date" value="{{ start_date|date:'Y-m-d' }}">
+            <input type="hidden" name="end_date" value="{{ end_date|date:'Y-m-d' }}">
+
+            <div class="col-md-6">
+                <label class="form-label">Course Event</label>
+                <select name="course_event" class="form-select">
+                    <option value="all" {% if course_event == "all" %}selected{% endif %}>All Courses</option>
+                    {% for c in available_courses %}
+                        <option value="{{ c }}" {% if course_event == c %}selected{% endif %}>{{ c }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="col-md-6 d-flex align-items-end">
+                <button type="submit" name="action" value="run_query" class="btn btn-primary">
+                    Run Query
+                </button>
+            </div>
+        </form>
+        {% endif %}
+
+        <!-- Result -->
+        {% if result is not None %}
+        <div class="alert alert-info">
+            <strong>Result:</strong> {{ result }}
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
+

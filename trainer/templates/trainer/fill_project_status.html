@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Update Project Status{% endblock %}
+{% block content %}
+<div class="container py-4">
+    <h2>Your Project Status Call Assignments</h2>
+
+    {% if assignments %}
+    <table class="table table-bordered">
+        <thead class="bg-primary text-white">
+            <tr>
+                <th>Date</th>
+                <th>Meeting Link</th>
+                <th>Account</th>
+                <th>Password</th>
+                <th>8 AM</th>
+                <th>3 PM</th>
+                <th>9 PM</th>
+                <th>Update</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in assignments %}
+            <tr>
+                <form method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="assignment_id" value="{{ item.id }}">
+                    <td>{{ item.date }}</td>
+                    <td><a href="{{ item.meeting_link }}" target="_blank">Join</a></td>
+                    <td>{{ item.account }}</td>
+                    <td>{{ item.password }}</td>
+                    <td><input type="text" name="status_8am" class="form-control" value="{{ item.status_8am|default:'' }}" placeholder="not taken"></td>
+                    <td><input type="text" name="status_3pm" class="form-control" value="{{ item.status_3pm|default:'' }}" placeholder="not taken"></td>
+                    <td><input type="text" name="status_9pm" class="form-control" value="{{ item.status_9pm|default:'' }}" placeholder="not taken"></td>
+                    <td><button type="submit" class="btn btn-sm btn-primary">Save</button></td>
+                </form>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p>No assignments found.</p>
+    {% endif %}
+</div>
+{% endblock %}
+

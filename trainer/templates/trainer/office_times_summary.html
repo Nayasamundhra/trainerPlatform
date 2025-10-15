@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block title %}Office Times Summary{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-body">
+        <h1>Office Times Summary</h1>
+
+        <form method="post">
+            {% csrf_token %}
+            <div class="row mb-3">
+                <div class="col">
+                    <label for="from_date" class="form-label">From Date</label>
+                    <input type="date" id="from_date" name="from_date" class="form-control" required>
+                </div>
+                <div class="col">
+                    <label for="to_date" class="form-label">To Date</label>
+                    <input type="date" id="to_date" name="to_date" class="form-control" required>
+                </div>
+                <div class="col">
+                    <label for="trainer" class="form-label">Trainer</label>
+                    <select id="trainer" name="trainer" class="form-control">
+                        <option value="">-- All Trainers --</option>
+                        {% for trainer in trainers %}
+                            <option value="{{ trainer.id }}">{{ trainer.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <button type="submit" class="btn btn-primary">Filter</button>
+                <button type="submit" name="export_csv" value="1" class="btn btn-primary">Export as CSV</button>
+            </div>
+        </form>
+
+        {% if results %}
+            <table class="table table-bordered mt-4">
+                <thead>
+                    <tr>
+                        <th>Trainer</th>
+                        <th>Date</th>
+                        <th>Login Time</th>
+                        <th>Logout Time</th>
+                        <th>Leave Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for r in results %}
+                        <tr>
+                            <td>{{ r.trainer.name }}</td>
+                            <td>{{ r.date }}</td>
+                            <td>{{ r.login_time }}</td>
+                            <td>{{ r.logout_time }}</td>
+                            <td>{{ r.leave_type }}</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
+

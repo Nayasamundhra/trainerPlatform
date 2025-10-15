@@ -1,0 +1,1577 @@
+nohup: ignoring input
+Watching for file changes with StatReloader
+2025-09-07 07:16:34.566019: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-07 07:16:34.568994: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-07 07:16:34.581306: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757229394.600404 1295091 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757229394.605609 1295091 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-07 07:16:34.622600: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-07 07:16:36.328014: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[07/Sep/2025 07:16:39] "GET / HTTP/1.1" 302 0
+[07/Sep/2025 07:16:39] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[07/Sep/2025 07:16:41] "GET /trainer/home/ HTTP/1.1" 200 7926
+[07/Sep/2025 07:16:42] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[07/Sep/2025 07:16:45] "GET /trainer/ HTTP/1.1" 200 4447
+[07/Sep/2025 07:17:12] "GET /trainer/ HTTP/1.1" 200 5458
+[07/Sep/2025 07:21:20] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 6294
+[07/Sep/2025 07:22:06] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[07/Sep/2025 07:22:07] "GET /trainer/update_office_times/Haritha%20VVSS/ HTTP/1.1" 200 6454
+[07/Sep/2025 07:22:15] "POST /trainer/update_office_times/Haritha%20VVSS/ HTTP/1.1" 302 0
+[07/Sep/2025 07:22:16] "GET /trainer/update_office_times/Haritha%20VVSS/ HTTP/1.1" 200 6454
+[07/Sep/2025 07:22:48] "POST /trainer/update_office_times/Haritha%20VVSS/ HTTP/1.1" 302 0
+[07/Sep/2025 07:22:48] "GET /trainer/update_office_times/Haritha%20VVSS/ HTTP/1.1" 200 6454
+[07/Sep/2025 07:23:09] "POST /trainer/update_office_times/Haritha%20VVSS/ HTTP/1.1" 302 0
+[07/Sep/2025 07:23:10] "GET /trainer/update_office_times/Haritha%20VVSS/ HTTP/1.1" 200 6454
+[07/Sep/2025 07:23:19] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14986
+[07/Sep/2025 07:23:32] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5492
+[07/Sep/2025 07:23:43] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[07/Sep/2025 07:23:43] "GET /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 200 5588
+Not Found: /robots.txt
+WARNING:django.request:Not Found: /robots.txt
+[07/Sep/2025 07:26:13] "GET /robots.txt HTTP/1.1" 404 3630
+[07/Sep/2025 07:26:15] "GET / HTTP/1.1" 200 1419
+[07/Sep/2025 07:26:28] "GET / HTTP/1.1" 302 0
+[07/Sep/2025 07:26:29] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[07/Sep/2025 07:26:29] "GET /trainer/home/ HTTP/1.1" 200 7926
+[07/Sep/2025 07:26:32] "GET /trainer/ HTTP/1.1" 200 5458
+[07/Sep/2025 07:31:44] "GET /trainer/submit-session-feedback/?date=2025-08-12 HTTP/1.1" 302 0
+[07/Sep/2025 07:31:45] "GET /?next=/trainer/submit-session-feedback/%3Fdate%3D2025-08-12 HTTP/1.1" 200 1419
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[07/Sep/2025 07:31:46] "GET /favicon.ico HTTP/1.1" 404 3633
+[07/Sep/2025 07:31:48] "POST /?next=/trainer/submit-session-feedback/%3Fdate%3D2025-08-12 HTTP/1.1" 302 0
+[07/Sep/2025 07:31:49] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[07/Sep/2025 07:31:54] "GET /trainer/ HTTP/1.1" 200 4123
+[07/Sep/2025 07:31:55] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[07/Sep/2025 07:31:59] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14046
+[07/Sep/2025 07:32:05] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4950
+[07/Sep/2025 07:32:33] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[07/Sep/2025 07:32:33] "GET /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 200 5110
+[07/Sep/2025 07:32:57] "POST /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 302 0
+[07/Sep/2025 07:32:57] "POST /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 302 0
+[07/Sep/2025 07:32:58] "GET /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 200 5110
+[07/Sep/2025 07:33:04] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13778
+[07/Sep/2025 07:33:15] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4950
+[07/Sep/2025 07:33:32] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[07/Sep/2025 07:33:33] "GET /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 200 5110
+[07/Sep/2025 07:33:48] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13644
+[07/Sep/2025 07:33:53] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4950
+[07/Sep/2025 07:34:26] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[07/Sep/2025 07:34:26] "GET /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 200 5110
+[07/Sep/2025 07:35:00] "POST /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 302 0
+[07/Sep/2025 07:35:01] "GET /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 200 5110
+[07/Sep/2025 07:35:19] "POST /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 302 0
+[07/Sep/2025 07:35:19] "GET /trainer/update_office_times/Mohd%20Kareemullah/ HTTP/1.1" 200 5110
+[07/Sep/2025 07:35:20] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13236
+[07/Sep/2025 07:35:21] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13236
+[07/Sep/2025 08:09:23] "GET /trainer/ HTTP/1.1" 200 3099
+[07/Sep/2025 08:09:24] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[07/Sep/2025 08:09:31] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[07/Sep/2025 08:10:16] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[07/Sep/2025 08:10:17] "GET /trainer/update_office_times/Nikitha%20CM/ HTTP/1.1" 200 5104
+[07/Sep/2025 08:11:03] "POST /trainer/update_office_times/Nikitha%20CM/ HTTP/1.1" 302 0
+[07/Sep/2025 08:11:04] "GET /trainer/update_office_times/Nikitha%20CM/ HTTP/1.1" 200 5104
+[07/Sep/2025 08:11:07] "GET /trainer/show-projects/ HTTP/1.1" 200 2752
+[07/Sep/2025 08:11:10] "GET / HTTP/1.1" 302 0
+[07/Sep/2025 08:11:10] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[07/Sep/2025 08:11:11] "GET /trainer/ HTTP/1.1" 200 3099
+[07/Sep/2025 09:42:23] "GET /trainer/ HTTP/1.1" 302 0
+[07/Sep/2025 09:42:23] "GET /admin/login/?next=/trainer/ HTTP/1.1" 200 4164
+[07/Sep/2025 09:42:23] "GET /static/admin/css/base.css HTTP/1.1" 200 22092
+[07/Sep/2025 09:42:23] "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2804
+[07/Sep/2025 09:42:23] "GET /static/admin/css/login.css HTTP/1.1" 200 951
+[07/Sep/2025 09:42:23] "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[07/Sep/2025 09:42:23] "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+[07/Sep/2025 09:42:23] "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+[07/Sep/2025 09:42:23] "GET /static/admin/css/responsive.css HTTP/1.1" 200 17972
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[07/Sep/2025 09:42:24] "GET /favicon.ico HTTP/1.1" 404 3633
+[07/Sep/2025 09:59:00] "POST /admin/login/?next=/trainer/ HTTP/1.1" 200 4322
+[07/Sep/2025 09:59:43] "POST /admin/login/?next=/trainer/ HTTP/1.1" 302 0
+[07/Sep/2025 09:59:43] "GET /trainer/ HTTP/1.1" 200 3099
+[07/Sep/2025 09:59:43] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[07/Sep/2025 09:59:49] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 3882
+[07/Sep/2025 10:57:17] "GET /trainer/ HTTP/1.1" 200 3099
+[07/Sep/2025 10:57:26] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 3882
+[07/Sep/2025 11:03:58] "GET / HTTP/1.1" 302 0
+[07/Sep/2025 11:03:58] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[07/Sep/2025 11:03:58] "GET /trainer/ HTTP/1.1" 200 3776
+[07/Sep/2025 11:03:58] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[07/Sep/2025 11:03:59] "GET /favicon.ico HTTP/1.1" 404 3633
+[07/Sep/2025 11:04:09] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4948
+[07/Sep/2025 11:04:10] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13644
+[07/Sep/2025 11:04:18] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4948
+[07/Sep/2025 11:04:51] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[07/Sep/2025 11:04:51] "GET /trainer/update_office_times/Kuldeep%20Tiwari/ HTTP/1.1" 200 5108
+[07/Sep/2025 11:05:28] "POST /trainer/update_office_times/Kuldeep%20Tiwari/ HTTP/1.1" 302 0
+[07/Sep/2025 11:05:28] "GET /trainer/update_office_times/Kuldeep%20Tiwari/ HTTP/1.1" 200 5108
+[07/Sep/2025 11:05:30] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13376
+[07/Sep/2025 11:10:37] "GET /trainer/home/ HTTP/1.1" 200 7926
+[07/Sep/2025 11:10:37] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[07/Sep/2025 11:10:39] "GET /favicon.ico HTTP/1.1" 404 3633
+[07/Sep/2025 11:10:51] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 16000
+[07/Sep/2025 11:10:58] "GET /trainer/update_office_times/KK/ HTTP/1.1" 200 6298
+[07/Sep/2025 11:16:30] "POST /trainer/update_office_times/KK/ HTTP/1.1" 302 0
+[07/Sep/2025 11:16:31] "GET /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 200 6458
+[07/Sep/2025 11:16:40] "POST /trainer/update_office_times/KK/ HTTP/1.1" 302 0
+[07/Sep/2025 11:16:59] "POST /trainer/update_office_times/KK/ HTTP/1.1" 302 0
+[07/Sep/2025 11:17:00] "GET /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 200 6530
+[07/Sep/2025 11:18:04] "POST /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 302 0
+[07/Sep/2025 11:18:04] "GET /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 200 6458
+[07/Sep/2025 11:19:39] "GET /trainer/ HTTP/1.1" 200 5671
+[07/Sep/2025 11:19:55] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5538
+[07/Sep/2025 11:26:51] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15732
+[07/Sep/2025 11:27:04] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 6298
+[07/Sep/2025 11:28:08] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[07/Sep/2025 11:28:08] "GET /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 200 6458
+[07/Sep/2025 11:28:15] "POST /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 200 6344
+[07/Sep/2025 11:38:55] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15592
+[07/Sep/2025 11:39:12] "GET /trainer/update_office_times/KK/ HTTP/1.1" 200 6298
+[07/Sep/2025 11:39:24] "POST /trainer/update_office_times/KK/ HTTP/1.1" 302 0
+[07/Sep/2025 11:39:25] "GET /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 200 6458
+[07/Sep/2025 12:04:24] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15452
+[07/Sep/2025 12:04:31] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15452
+[07/Sep/2025 12:04:48] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15452
+[07/Sep/2025 12:04:54] "GET /trainer/feedback-summary/ HTTP/1.1" 200 5261
+[07/Sep/2025 12:05:40] "GET /trainer/feedback-summary/?date=2025-09-01 HTTP/1.1" 200 9211
+[07/Sep/2025 12:21:12] "GET / HTTP/1.1" 200 1419
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[07/Sep/2025 12:21:12] "GET /favicon.ico HTTP/1.1" 404 3633
+[07/Sep/2025 12:21:35] "POST / HTTP/1.1" 302 0
+[07/Sep/2025 12:21:36] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[07/Sep/2025 12:21:36] "GET /trainer/ HTTP/1.1" 200 4589
+[07/Sep/2025 12:21:36] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[07/Sep/2025 12:23:16] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4946
+[07/Sep/2025 12:24:45] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[07/Sep/2025 12:24:45] "GET /trainer/update_office_times/Ayisha%20Sheik/ HTTP/1.1" 200 5106
+[07/Sep/2025 12:27:12] "POST /trainer/update_office_times/Ayisha%20Sheik/ HTTP/1.1" 302 0
+[07/Sep/2025 12:27:12] "GET /trainer/update_office_times/Ayisha%20Sheik/ HTTP/1.1" 200 5106
+[07/Sep/2025 12:28:27] "POST /trainer/update_office_times/Ayisha%20Sheik/ HTTP/1.1" 302 0
+[07/Sep/2025 12:28:27] "GET /trainer/update_office_times/Ayisha%20Sheik/ HTTP/1.1" 200 5106
+[07/Sep/2025 12:29:28] "POST /trainer/update_office_times/Ayisha%20Sheik/ HTTP/1.1" 302 0
+[07/Sep/2025 12:29:28] "GET /trainer/update_office_times/Ayisha%20Sheik/ HTTP/1.1" 200 5106
+[07/Sep/2025 12:29:35] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4302
+[07/Sep/2025 12:30:14] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[07/Sep/2025 12:30:14] "GET /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 200 4410
+[07/Sep/2025 12:30:50] "POST /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 302 0
+[07/Sep/2025 12:30:50] "GET /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 200 4518
+[07/Sep/2025 15:33:07] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13848
+[07/Sep/2025 15:33:07] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[07/Sep/2025 15:33:07] "GET /favicon.ico HTTP/1.1" 404 3633
+[07/Sep/2025 15:33:10] "GET /trainer/update_office_times/YK/ HTTP/1.1" 200 4942
+[07/Sep/2025 15:33:29] "POST /trainer/update_office_times/YK/ HTTP/1.1" 302 0
+[07/Sep/2025 15:33:29] "GET /trainer/update_office_times/Yukta%20VL/ HTTP/1.1" 200 5102
+[07/Sep/2025 15:34:09] "POST /trainer/update_office_times/Yukta%20VL/ HTTP/1.1" 302 0
+[07/Sep/2025 15:34:09] "GET /trainer/update_office_times/Yukta%20VL/ HTTP/1.1" 200 5102
+[07/Sep/2025 15:34:41] "POST /trainer/update_office_times/Yukta%20VL/ HTTP/1.1" 302 0
+[07/Sep/2025 15:34:41] "GET /trainer/update_office_times/Yukta%20VL/ HTTP/1.1" 200 5102
+[07/Sep/2025 15:34:43] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13440
+[07/Sep/2025 15:34:55] "GET /trainer/submit-session-feedback/?date=2025-09-02%20class= HTTP/1.1" 200 4468
+[07/Sep/2025 15:35:04] "GET /trainer/submit-session-feedback/?date=2025-09-06%20class= HTTP/1.1" 200 4468
+[07/Sep/2025 15:35:44] "POST /trainer/submit-session-feedback/?date=2025-09-06%20class= HTTP/1.1" 302 0
+[07/Sep/2025 15:35:44] "GET /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 200 4575
+[07/Sep/2025 15:36:06] "POST /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 302 0
+[07/Sep/2025 15:36:06] "GET /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 200 4682
+[07/Sep/2025 15:36:11] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13380
+[07/Sep/2025 15:36:18] "GET /trainer/submit-session-feedback/?date=2025-09-06%20class= HTTP/1.1" 200 4682
+[07/Sep/2025 15:36:32] "POST /trainer/submit-session-feedback/?date=2025-09-06%20class= HTTP/1.1" 302 0
+[07/Sep/2025 15:36:32] "GET /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 200 4789
+[07/Sep/2025 15:36:37] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13380
+[07/Sep/2025 16:05:17] "GET /trainer/ HTTP/1.1" 200 3099
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[07/Sep/2025 16:05:18] "GET /favicon.ico HTTP/1.1" 404 3633
+[07/Sep/2025 18:07:45] "GET /trainer/feedback-summary/?date=2025-09-02 HTTP/1.1" 200 7129
+[07/Sep/2025 18:07:45] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 00:09:33] "GET /trainer/feedback-summary/?date=2025-09-03 HTTP/1.1" 200 11236
+[08/Sep/2025 00:09:33] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 02:20:29] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 02:20:29] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 02:20:29] "GET /trainer/ HTTP/1.1" 200 4600
+[08/Sep/2025 02:20:30] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 02:20:30] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 02:20:44] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4245
+[08/Sep/2025 02:20:50] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14105
+[08/Sep/2025 02:21:00] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4245
+[08/Sep/2025 02:21:02] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4245
+[08/Sep/2025 02:21:13] "GET /trainer/ HTTP/1.1" 200 4600
+[08/Sep/2025 03:21:46] "GET / HTTP/1.1" 200 1419
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 03:21:47] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 03:22:01] "POST / HTTP/1.1" 302 0
+[08/Sep/2025 03:22:02] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 03:22:02] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 03:22:02] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 03:22:05] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4942
+[08/Sep/2025 03:22:22] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 03:22:23] "GET /trainer/update_office_times/Priyanga/ HTTP/1.1" 200 5102
+[08/Sep/2025 03:22:28] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 03:22:28] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 03:22:29] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 03:22:37] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14024
+[08/Sep/2025 03:22:44] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4942
+[08/Sep/2025 03:23:35] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 03:23:35] "GET /trainer/update_office_times/Priyanga/ HTTP/1.1" 200 5102
+[08/Sep/2025 03:24:02] "POST /trainer/update_office_times/Priyanga/ HTTP/1.1" 302 0
+[08/Sep/2025 03:24:03] "GET /trainer/update_office_times/Priyanga/ HTTP/1.1" 200 5102
+[08/Sep/2025 03:24:05] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13756
+[08/Sep/2025 03:24:17] "GET /trainer/submit-session-feedback/?date=2025-09-02%20class= HTTP/1.1" 200 3880
+[08/Sep/2025 03:24:32] "POST /logout/ HTTP/1.1" 302 0
+[08/Sep/2025 03:24:32] "GET / HTTP/1.1" 200 1419
+[08/Sep/2025 03:28:24] "GET /trainer/feedback-summary/?date=2025-09-11 HTTP/1.1" 200 5160
+[08/Sep/2025 03:28:30] "GET /trainer/feedback-summary/?date=2025-09-04 HTTP/1.1" 200 10068
+[08/Sep/2025 03:59:06] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4941
+[08/Sep/2025 03:59:07] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 03:59:07] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 03:59:10] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14252
+[08/Sep/2025 03:59:11] "GET /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 03:59:11] "GET /trainer/trainer/my-summary/ HTTP/1.1" 302 0
+[08/Sep/2025 04:00:58] "GET /trainer/update_office_times/Surya%20S/ HTTP/1.1" 302 0
+[08/Sep/2025 04:00:58] "GET /?next=/trainer/update_office_times/Surya%2520S/ HTTP/1.1" 200 1419
+[08/Sep/2025 04:20:22] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 04:20:23] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 04:20:24] "GET /trainer/home/ HTTP/1.1" 200 7926
+[08/Sep/2025 04:20:26] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 04:20:28] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 04:21:24] "GET /trainer/show-projects/ HTTP/1.1" 200 4100
+[08/Sep/2025 04:21:25] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 04:21:27] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 04:21:27] "GET /trainer/ HTTP/1.1" 200 5603
+[08/Sep/2025 04:23:02] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:03] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:04] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:05] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:06] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:06] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:07] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:08] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:09] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:09] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:10] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:11] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:12] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:12] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:12] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:13] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:14] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:14] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:15] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:16] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:16] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:17] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:17] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:17] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:18] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:19] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:19] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:20] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:20] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:21] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:22] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:22] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:23] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:24] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:24] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:25] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:25] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:26] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:26] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:27] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:27] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:27] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:28] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:28] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:29] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:29] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:30] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:30] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:30] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:31] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:32] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:32] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:33] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:40] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:41] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:41] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:44] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:45] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:46] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:46] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:47] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:48] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:48] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:49] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:49] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:50] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:50] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:51] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:52] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:53] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:54] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:54] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:55] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:55] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:56] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:56] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:57] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:57] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:57] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:58] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:59] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:59] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:23:59] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:00] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:01] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:01] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:02] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:02] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:03] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:03] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:04] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:04] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:05] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:05] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:05] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:06] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:06] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:07] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:08] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:09] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:09] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:10] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:10] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:11] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:11] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:11] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:12] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:13] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:13] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:14] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:14] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:14] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:15] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:16] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:16] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:17] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:17] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:17] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:18] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:18] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:18] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:19] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:19] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:20] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:20] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:20] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:21] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:21] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:22] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:23] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:23] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:24] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:24] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:24] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:25] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:25] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:25] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:26] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:27] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:27] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:28] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:28] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:28] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:29] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:30] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:30] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:31] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:31] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:31] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:32] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:32] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:32] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:33] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:24:33] "POST /batch/receive-data/ HTTP/1.1" 200 28
+[08/Sep/2025 04:32:29] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15446
+[08/Sep/2025 04:35:02] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 04:35:03] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 04:35:04] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 04:35:07] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4949
+[08/Sep/2025 04:35:10] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14164
+[08/Sep/2025 04:35:16] "GET /trainer/update_office_times/SL/ HTTP/1.1" 200 4949
+[08/Sep/2025 04:35:54] "POST /trainer/update_office_times/SL/ HTTP/1.1" 302 0
+[08/Sep/2025 04:35:55] "GET /trainer/update_office_times/Salmani%20Praveen/ HTTP/1.1" 200 5109
+[08/Sep/2025 04:35:58] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14030
+[08/Sep/2025 04:36:00] "GET /trainer/submit-session-feedback/?date=2025-09-06%20class= HTTP/1.1" 200 3887
+[08/Sep/2025 04:36:06] "GET /trainer/update_office_times/SL/ HTTP/1.1" 200 4949
+[08/Sep/2025 04:36:42] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4949
+[08/Sep/2025 04:36:48] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14030
+[08/Sep/2025 04:37:11] "GET /trainer/update_office_times/SL/ HTTP/1.1" 200 4949
+[08/Sep/2025 04:38:29] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5492
+[08/Sep/2025 04:38:38] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5492
+/home/devteam/trainer_platform/trainerPlatform/batch/models.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/batch/models.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 07, 2025 - 07:16:36
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: RP
+Current logged in user: RP
+Current logged in user: KK
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: YK
+Current logged in user: YK
+Current logged in user: YK
+Current logged in user: YK
+Current logged in user: YK
+Current logged in user: YK
+Current logged in user: YK
+Current logged in user: YK
+Current logged in user: YK
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: PG
+Current logged in user: SL
+Current logged in user: HV
+Current logged in user: HV
+Watching for file changes with StatReloader
+2025-09-08 04:55:58.072097: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-08 04:55:58.074895: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-08 04:55:58.085280: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757307358.102974 1839059 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757307358.108205 1839059 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-08 04:55:58.126066: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-08 04:55:59.982058: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[08/Sep/2025 05:42:48] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 05:42:54] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14030
+[08/Sep/2025 05:42:57] "GET /trainer/update_office_times/SL/ HTTP/1.1" 200 4949
+[08/Sep/2025 05:43:14] "POST /trainer/update_office_times/SL/ HTTP/1.1" 302 0
+[08/Sep/2025 05:43:15] "GET /trainer/update_office_times/Salmani%20Praveen/ HTTP/1.1" 200 5109
+[08/Sep/2025 05:43:19] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13890
+[08/Sep/2025 05:43:22] "GET /trainer/update_office_times/SL/ HTTP/1.1" 200 4949
+[08/Sep/2025 05:43:35] "POST /trainer/update_office_times/SL/ HTTP/1.1" 302 0
+[08/Sep/2025 05:43:35] "GET /trainer/update_office_times/Salmani%20Praveen/ HTTP/1.1" 200 5109
+[08/Sep/2025 05:43:38] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13750
+[08/Sep/2025 05:48:43] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 05:48:43] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 05:48:44] "GET /trainer/home/ HTTP/1.1" 200 7926
+[08/Sep/2025 05:48:45] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 05:48:46] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 05:48:47] "GET /trainer/home/ HTTP/1.1" 200 7926
+[08/Sep/2025 05:48:50] "GET /trainer/ HTTP/1.1" 200 5603
+[08/Sep/2025 05:49:41] "GET / HTTP/1.1" 200 1419
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 05:49:43] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 05:49:56] "POST / HTTP/1.1" 302 0
+[08/Sep/2025 05:49:57] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 05:49:57] "GET /trainer/ HTTP/1.1" 200 4134
+[08/Sep/2025 05:49:58] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 05:50:04] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14024
+[08/Sep/2025 05:50:09] "GET /trainer/update_office_times/RV/ HTTP/1.1" 200 4941
+[08/Sep/2025 05:50:57] "POST /trainer/update_office_times/RV/ HTTP/1.1" 302 0
+[08/Sep/2025 05:50:58] "GET /trainer/update_office_times/Rahul%20V/ HTTP/1.1" 200 5101
+[08/Sep/2025 05:51:06] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13890
+[08/Sep/2025 05:53:34] "GET /trainer/update_office_times/RV/ HTTP/1.1" 200 4941
+[08/Sep/2025 05:55:02] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 05:55:03] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 05:55:03] "GET /trainer/ HTTP/1.1" 200 5088
+[08/Sep/2025 05:55:04] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15446
+[08/Sep/2025 05:55:05] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 05:55:06] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 05:55:13] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14105
+[08/Sep/2025 05:55:33] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4329
+[08/Sep/2025 05:55:42] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14105
+[08/Sep/2025 05:55:54] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4329
+[08/Sep/2025 05:56:01] "GET /trainer/submit-session-feedback/?date=2025-09-04 HTTP/1.1" 200 5005
+[08/Sep/2025 05:56:31] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4329
+[08/Sep/2025 05:56:37] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4329
+[08/Sep/2025 05:58:53] "GET /trainer/ HTTP/1.1" 200 5603
+[08/Sep/2025 05:59:10] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[08/Sep/2025 05:59:10] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4424
+[08/Sep/2025 06:01:47] "GET /trainer/ HTTP/1.1" 200 5603
+[08/Sep/2025 06:02:07] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14045
+[08/Sep/2025 06:02:08] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14045
+[08/Sep/2025 06:03:00] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 06:03:01] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4519
+[08/Sep/2025 06:03:51] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 06:03:52] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4614
+[08/Sep/2025 06:03:59] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4943
+[08/Sep/2025 06:04:27] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14045
+[08/Sep/2025 06:05:05] "GET /trainer/show-youtube-recordings/ HTTP/1.1" 200 4464
+[08/Sep/2025 06:05:10] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4614
+[08/Sep/2025 06:12:05] "GET /trainer/doubt-my-sessions/ HTTP/1.1" 200 3278
+[08/Sep/2025 06:12:05] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 06:12:05] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 06:12:26] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4942
+[08/Sep/2025 06:12:28] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14298
+[08/Sep/2025 06:12:35] "GET /trainer/update_office_times/SR/ HTTP/1.1" 200 4942
+[08/Sep/2025 06:13:03] "POST /trainer/update_office_times/SR/ HTTP/1.1" 302 0
+[08/Sep/2025 06:13:03] "GET /trainer/update_office_times/Snegha%20R/ HTTP/1.1" 200 5102
+[08/Sep/2025 06:13:28] "POST /trainer/update_office_times/Snegha%20R/ HTTP/1.1" 302 0
+[08/Sep/2025 06:13:28] "GET /trainer/update_office_times/Snegha%20R/ HTTP/1.1" 200 5102
+[08/Sep/2025 06:14:06] "POST /trainer/update_office_times/Snegha%20R/ HTTP/1.1" 302 0
+[08/Sep/2025 06:14:06] "GET /trainer/update_office_times/Snegha%20R/ HTTP/1.1" 200 5102
+[08/Sep/2025 06:14:47] "POST /trainer/update_office_times/Snegha%20R/ HTTP/1.1" 302 0
+[08/Sep/2025 06:14:47] "GET /trainer/update_office_times/Snegha%20R/ HTTP/1.1" 200 5102
+[08/Sep/2025 06:14:49] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13755
+[08/Sep/2025 06:36:44] "GET / HTTP/1.1" 200 1419
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 06:36:46] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 06:36:56] "POST / HTTP/1.1" 302 0
+[08/Sep/2025 06:36:57] "GET / HTTP/1.1" 200 1549
+[08/Sep/2025 06:37:07] "GET /trainer/trainer/my-summary/ HTTP/1.1" 302 0
+[08/Sep/2025 06:37:07] "GET /admin/login/?next=/trainer/trainer/my-summary/ HTTP/1.1" 200 4202
+[08/Sep/2025 06:38:08] "GET /trainer/submit-session-feedback/?date=2025-09-02%20class= HTTP/1.1" 302 0
+[08/Sep/2025 06:38:09] "GET /?next=/trainer/submit-session-feedback/%3Fdate%3D2025-09-02%2520class%3D HTTP/1.1" 200 1419
+[08/Sep/2025 06:38:47] "GET /trainer/ HTTP/1.1" 302 0
+[08/Sep/2025 06:38:47] "GET /admin/login/?next=/trainer/ HTTP/1.1" 200 4164
+[08/Sep/2025 06:38:48] "GET /static/admin/css/responsive.css HTTP/1.1" 200 17972
+[08/Sep/2025 06:38:48] "GET /static/admin/css/login.css HTTP/1.1" 200 951
+[08/Sep/2025 06:38:48] "GET /static/admin/css/base.css HTTP/1.1" 200 22092
+[08/Sep/2025 06:38:48] "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+[08/Sep/2025 06:38:48] "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2804
+[08/Sep/2025 06:38:48] "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[08/Sep/2025 06:38:49] "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+[08/Sep/2025 06:39:11] "POST /admin/login/?next=/trainer/ HTTP/1.1" 200 4348
+[08/Sep/2025 06:39:27] "POST /admin/login/?next=/trainer/ HTTP/1.1" 200 4322
+[08/Sep/2025 06:39:37] "POST /admin/login/?next=/trainer/ HTTP/1.1" 200 4322
+[08/Sep/2025 06:39:38] "POST /admin/login/?next=/trainer/ HTTP/1.1" 200 4322
+[08/Sep/2025 06:39:59] "GET / HTTP/1.1" 200 1419
+[08/Sep/2025 06:40:04] "GET /password-reset/ HTTP/1.1" 200 4055
+[08/Sep/2025 06:40:05] "GET /static/admin/css/forms.css HTTP/1.1" 200 8794
+[08/Sep/2025 06:40:06] "GET /static/admin/css/widgets.css HTTP/1.1" 200 11564
+Failed to send password reset email to 119
+Traceback (most recent call last):
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/contrib/auth/forms.py", line 424, in send_mail
+    email_message.send()
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/mail/message.py", line 301, in send
+    return self.get_connection(fail_silently).send_messages([self])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/mail/backends/smtp.py", line 128, in send_messages
+    new_conn_created = self.open()
+                       ^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/mail/backends/smtp.py", line 86, in open
+    self.connection = self.connection_class(
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/socket.py", line 865, in create_connection
+    raise exceptions[0]
+  File "/usr/lib64/python3.12/socket.py", line 850, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+ERROR:django.contrib.auth:Failed to send password reset email to 119
+Traceback (most recent call last):
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/contrib/auth/forms.py", line 424, in send_mail
+    email_message.send()
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/mail/message.py", line 301, in send
+    return self.get_connection(fail_silently).send_messages([self])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/mail/backends/smtp.py", line 128, in send_messages
+    new_conn_created = self.open()
+                       ^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/mail/backends/smtp.py", line 86, in open
+    self.connection = self.connection_class(
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/socket.py", line 865, in create_connection
+    raise exceptions[0]
+  File "/usr/lib64/python3.12/socket.py", line 850, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+[08/Sep/2025 06:40:13] "POST /password-reset/ HTTP/1.1" 302 0
+[08/Sep/2025 06:40:13] "GET /password-reset/done/ HTTP/1.1" 200 3625
+[08/Sep/2025 06:42:55] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 06:42:56] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 06:42:56] "GET /trainer/home/ HTTP/1.1" 200 7926
+[08/Sep/2025 06:42:59] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 06:42:59] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 06:43:02] "GET /trainer/ HTTP/1.1" 200 5805
+[08/Sep/2025 06:55:16] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 06:55:16] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 06:55:24] "GET /trainer/add_task/ HTTP/1.1" 200 2734
+[08/Sep/2025 06:55:26] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 06:55:26] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 06:55:26] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 06:56:15] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14432
+[08/Sep/2025 08:39:49] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 6294
+[08/Sep/2025 08:40:01] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 08:40:01] "GET /trainer/update_office_times/Nikhil%20Hegde/ HTTP/1.1" 200 6454
+[08/Sep/2025 08:40:17] "POST /trainer/update_office_times/Nikhil%20Hegde/ HTTP/1.1" 302 0
+[08/Sep/2025 08:40:18] "GET /trainer/update_office_times/Nikhil%20Hegde/ HTTP/1.1" 200 6454
+[08/Sep/2025 08:40:22] "POST /trainer/update_office_times/Nikhil%20Hegde/ HTTP/1.1" 200 6340
+[08/Sep/2025 08:40:31] "POST /trainer/update_office_times/Nikhil%20Hegde/ HTTP/1.1" 302 0
+[08/Sep/2025 08:40:31] "GET /trainer/update_office_times/Nikhil%20Hegde/ HTTP/1.1" 200 6454
+[08/Sep/2025 09:09:31] "GET /trainer/home/ HTTP/1.1" 200 7926
+[08/Sep/2025 09:09:31] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 09:34:47] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 09:34:48] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 09:34:49] "GET /trainer/ HTTP/1.1" 200 4747
+[08/Sep/2025 09:34:50] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 09:35:28] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 09:35:36] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4302
+[08/Sep/2025 09:37:12] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[08/Sep/2025 09:37:12] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4410
+[08/Sep/2025 09:39:28] "GET /trainer/submit-session-feedback/?date=2025-09-01 HTTP/1.1" 200 3884
+[08/Sep/2025 09:39:32] "GET /trainer/submit-session-feedback/?date=2025-09-01 HTTP/1.1" 200 3884
+[08/Sep/2025 09:43:24] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 09:43:25] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 09:43:26] "GET /trainer/ HTTP/1.1" 200 4747
+[08/Sep/2025 09:43:27] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 09:43:29] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 09:43:48] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4410
+[08/Sep/2025 09:44:22] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[08/Sep/2025 09:44:23] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4518
+[08/Sep/2025 09:45:12] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 09:45:13] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4624
+[08/Sep/2025 09:45:55] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 09:45:55] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4732
+[08/Sep/2025 09:47:55] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 09:47:55] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4838
+[08/Sep/2025 09:48:19] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 09:48:19] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4946
+[08/Sep/2025 09:49:05] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 09:49:06] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5052
+[08/Sep/2025 09:49:56] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 09:49:56] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5160
+[08/Sep/2025 09:50:35] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 09:50:35] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5266
+[08/Sep/2025 09:51:25] "GET /trainer/ HTTP/1.1" 200 4747
+[08/Sep/2025 10:13:30] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 10:13:30] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 10:13:31] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 10:13:37] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 10:51:20] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 10:51:22] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 10:51:23] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 10:51:25] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4949
+[08/Sep/2025 10:51:29] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13750
+[08/Sep/2025 10:55:45] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 10:55:45] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 10:55:46] "GET /trainer/ HTTP/1.1" 200 4134
+[08/Sep/2025 10:55:47] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 10:55:49] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13890
+[08/Sep/2025 10:55:58] "GET /trainer/update_office_times/RV/ HTTP/1.1" 200 4941
+[08/Sep/2025 10:56:31] "POST /trainer/update_office_times/RV/ HTTP/1.1" 302 0
+[08/Sep/2025 10:56:32] "GET /trainer/update_office_times/Rahul%20V/ HTTP/1.1" 200 5101
+[08/Sep/2025 10:56:35] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13756
+[08/Sep/2025 11:51:02] "GET /trainer/submit-mock-slots/ HTTP/1.1" 302 0
+[08/Sep/2025 11:51:02] "GET /admin/login/?next=/trainer/submit-mock-slots/ HTTP/1.1" 200 4200
+[08/Sep/2025 11:51:03] "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2804
+[08/Sep/2025 11:51:03] "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[08/Sep/2025 11:51:03] "GET /static/admin/css/login.css HTTP/1.1" 200 951
+[08/Sep/2025 11:51:03] "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+[08/Sep/2025 11:51:03] "GET /static/admin/css/responsive.css HTTP/1.1" 200 17972
+[08/Sep/2025 11:51:03] "GET /static/admin/css/base.css HTTP/1.1" 200 22092
+[08/Sep/2025 11:51:03] "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 11:51:03] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 11:51:14] "POST /admin/login/?next=/trainer/submit-mock-slots/ HTTP/1.1" 302 0
+[08/Sep/2025 11:51:14] "GET /trainer/submit-mock-slots/ HTTP/1.1" 200 4142
+[08/Sep/2025 11:51:15] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 11:51:28] "POST /trainer/submit-mock-slots/ HTTP/1.1" 302 0
+[08/Sep/2025 11:51:29] "GET /trainer/submit-mock-slots/ HTTP/1.1" 200 4360
+[08/Sep/2025 11:51:41] "POST /trainer/submit-mock-slots/ HTTP/1.1" 302 0
+[08/Sep/2025 11:51:41] "GET /trainer/submit-mock-slots/ HTTP/1.1" 200 4645
+[08/Sep/2025 11:51:55] "POST /trainer/submit-mock-slots/ HTTP/1.1" 302 0
+[08/Sep/2025 11:51:55] "GET /trainer/submit-mock-slots/ HTTP/1.1" 200 4929
+[08/Sep/2025 11:59:27] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 11:59:28] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 12:08:12] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4949
+[08/Sep/2025 12:08:34] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 12:08:34] "GET /trainer/update_office_times/Salmani%20Praveen/ HTTP/1.1" 200 5109
+[08/Sep/2025 12:59:44] "GET /trainer/home/ HTTP/1.1" 200 7926
+[08/Sep/2025 13:13:51] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5492
+[08/Sep/2025 13:13:51] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 14:15:12] "GET / HTTP/1.1" 200 1419
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 14:15:14] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 14:15:18] "POST / HTTP/1.1" 302 0
+[08/Sep/2025 14:15:19] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 14:15:20] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 14:15:22] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 14:15:30] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 14:16:21] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 14:16:21] "GET /trainer/update_office_times/Hemanth%20SB/ HTTP/1.1" 200 5104
+[08/Sep/2025 14:16:23] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14957
+[08/Sep/2025 14:16:36] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 14:17:05] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 14:17:06] "GET /trainer/update_office_times/Hemanth%20SB/ HTTP/1.1" 200 5104
+[08/Sep/2025 14:17:08] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14823
+[08/Sep/2025 14:17:14] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 5104
+[08/Sep/2025 14:17:33] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14823
+[08/Sep/2025 14:17:33] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 14:17:33] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 6294
+[08/Sep/2025 14:17:34] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 14:17:39] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14683
+[08/Sep/2025 14:17:39] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14683
+[08/Sep/2025 14:17:44] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 14:18:09] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 14:18:09] "GET /trainer/update_office_times/Nikhil%20Hegde/ HTTP/1.1" 200 6454
+[08/Sep/2025 14:18:10] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 14:18:11] "GET /trainer/update_office_times/Hemanth%20SB/ HTTP/1.1" 200 5104
+[08/Sep/2025 14:18:14] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5510
+[08/Sep/2025 14:18:15] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14549
+[08/Sep/2025 14:18:22] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 14:18:31] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[08/Sep/2025 14:18:31] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5607
+[08/Sep/2025 14:18:32] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 14:18:33] "GET /trainer/update_office_times/Hemanth%20SB/ HTTP/1.1" 200 5104
+[08/Sep/2025 14:18:45] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 14:18:45] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5702
+[08/Sep/2025 14:18:55] "POST /trainer/update_office_times/Hemanth%20SB/ HTTP/1.1" 302 0
+[08/Sep/2025 14:18:55] "GET /trainer/update_office_times/Hemanth%20SB/ HTTP/1.1" 200 5104
+[08/Sep/2025 14:18:58] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14280
+[08/Sep/2025 14:19:07] "GET /trainer/trainer/my-summary/?trainer=ML HTTP/1.1" 200 14229
+[08/Sep/2025 14:19:11] "GET /trainer/trainer/my-summary/?trainer=RM HTTP/1.1" 200 14012
+[08/Sep/2025 14:19:20] "GET /trainer/trainer/my-summary/?trainer=SR HTTP/1.1" 200 13841
+[08/Sep/2025 14:19:35] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14280
+[08/Sep/2025 14:19:47] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 14:19:58] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 14:20:01] "GET /trainer/update_office_times/Hemanth%20SB/ HTTP/1.1" 200 5104
+[08/Sep/2025 14:50:04] "GET /trainer/submit-session-feedback/?date=2025-09-04 HTTP/1.1" 200 3982
+[08/Sep/2025 14:50:10] "GET /trainer/ HTTP/1.1" 200 4126
+[08/Sep/2025 14:50:11] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 14:50:18] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4105
+[08/Sep/2025 14:50:44] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[08/Sep/2025 14:50:45] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4214
+[08/Sep/2025 14:51:01] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 14:51:02] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4320
+[08/Sep/2025 14:54:41] "GET /trainer/ HTTP/1.1" 200 5805
+[08/Sep/2025 14:58:17] "GET /trainer/ HTTP/1.1" 200 5603
+[08/Sep/2025 14:59:10] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5492
+[08/Sep/2025 14:59:16] "GET /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 200 5588
+[08/Sep/2025 15:00:17] "GET /trainer/ HTTP/1.1" 200 5603
+[08/Sep/2025 15:07:12] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5492
+[08/Sep/2025 15:07:23] "GET /trainer/submit-session-feedback/?date=2025-09-07 HTTP/1.1" 200 5588
+[08/Sep/2025 15:09:40] "GET /trainer/ HTTP/1.1" 200 5603
+[08/Sep/2025 16:08:28] "GET / HTTP/1.1" 200 1419
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 16:08:29] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 16:08:42] "POST / HTTP/1.1" 302 0
+[08/Sep/2025 16:08:43] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 16:08:43] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 16:08:45] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 16:08:51] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4942
+[08/Sep/2025 16:09:24] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 16:09:25] "GET /trainer/update_office_times/Priyanga/ HTTP/1.1" 200 5102
+[08/Sep/2025 16:09:29] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 13622
+[08/Sep/2025 16:34:02] "GET /trainer/home/ HTTP/1.1" 200 7926
+[08/Sep/2025 16:34:03] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[08/Sep/2025 16:34:04] "GET /favicon.ico HTTP/1.1" 404 3633
+[08/Sep/2025 16:34:13] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5710
+[08/Sep/2025 16:45:11] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[08/Sep/2025 16:45:12] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5807
+[08/Sep/2025 16:46:09] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 16:46:09] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5913
+[08/Sep/2025 16:50:33] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 6298
+[08/Sep/2025 16:50:50] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 16:50:50] "GET /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 200 6458
+[08/Sep/2025 16:51:03] "POST /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 302 0
+[08/Sep/2025 16:51:03] "GET /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 200 6458
+[08/Sep/2025 16:51:47] "POST /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 302 0
+[08/Sep/2025 16:51:47] "GET /trainer/update_office_times/Kalpana%20Kadirvel/ HTTP/1.1" 200 6458
+[08/Sep/2025 16:51:50] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15778
+[08/Sep/2025 16:52:03] "GET /trainer/trainer/my-summary/?trainer=LM HTTP/1.1" 200 15775
+[08/Sep/2025 17:06:43] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 17:06:44] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 17:06:44] "GET /trainer/home/ HTTP/1.1" 200 7926
+[08/Sep/2025 17:06:51] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5702
+[08/Sep/2025 17:07:10] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[08/Sep/2025 17:07:10] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5808
+[08/Sep/2025 17:08:22] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 17:08:23] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 17:08:37] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 17:08:38] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 17:08:38] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 17:10:08] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 17:10:13] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 17:10:16] "GET /trainer/show-projects/ HTTP/1.1" 200 2752
+[08/Sep/2025 17:10:22] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 17:10:22] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 17:10:23] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 17:11:01] "GET /trainer/add_task/ HTTP/1.1" 200 2734
+[08/Sep/2025 17:11:04] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 17:11:09] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 17:11:17] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 17:11:29] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 17:11:29] "GET / HTTP/1.1" 302 0
+[08/Sep/2025 17:11:31] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[08/Sep/2025 17:11:32] "GET /trainer/ HTTP/1.1" 200 3099
+[08/Sep/2025 17:11:39] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 3882
+[08/Sep/2025 17:11:43] "GET /trainer/doubt-my-sessions/ HTTP/1.1" 200 3278
+[08/Sep/2025 17:11:46] "GET /trainer/fill-project-status/ HTTP/1.1" 200 2761
+[08/Sep/2025 17:11:54] "GET /trainer/show-projects/ HTTP/1.1" 200 2752
+[08/Sep/2025 17:12:00] "GET /trainer/fill-project-status/ HTTP/1.1" 302 0
+[08/Sep/2025 17:12:04] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4944
+[08/Sep/2025 17:12:22] "GET /?next=/trainer/fill-project-status/ HTTP/1.1" 200 1419
+[08/Sep/2025 17:13:15] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[08/Sep/2025 17:13:16] "GET /trainer/update_office_times/Nikitha%20CM/ HTTP/1.1" 200 5104
+[08/Sep/2025 17:47:20] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5492
+[08/Sep/2025 17:47:21] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[08/Sep/2025 17:47:36] "POST /trainer/submit-session-feedback/ HTTP/1.1" 302 0
+[08/Sep/2025 17:47:36] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5588
+[08/Sep/2025 17:47:49] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[08/Sep/2025 17:47:49] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5682
+[09/Sep/2025 02:52:32] "GET /password-reset/ HTTP/1.1" 200 4055
+[09/Sep/2025 02:52:39] "GET /trainer/trainer/my-summary/?trainer=YK HTTP/1.1" 200 16276
+[09/Sep/2025 02:52:40] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[09/Sep/2025 02:52:44] "GET /trainer/trainer/my-summary/?trainer=NC HTTP/1.1" 200 16100
+[09/Sep/2025 02:52:50] "GET /trainer/trainer/my-summary/?trainer=HB HTTP/1.1" 200 15970
+[09/Sep/2025 02:52:56] "GET /trainer/trainer/my-summary/?trainer=HV HTTP/1.1" 200 16007
+[09/Sep/2025 02:53:00] "GET /trainer/trainer/my-summary/?trainer=AY HTTP/1.1" 200 16059
+[09/Sep/2025 03:27:47] "GET / HTTP/1.1" 302 0
+[09/Sep/2025 03:27:48] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[09/Sep/2025 03:27:48] "GET /trainer/ HTTP/1.1" 200 4747
+[09/Sep/2025 03:27:49] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[09/Sep/2025 03:27:50] "GET /favicon.ico HTTP/1.1" 404 3633
+[09/Sep/2025 03:27:53] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 4320
+[09/Sep/2025 03:27:53] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[09/Sep/2025 03:27:58] "GET /trainer/submit-session-feedback/?date=2025-09-09 HTTP/1.1" 200 4105
+[09/Sep/2025 03:27:59] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4946
+[09/Sep/2025 03:28:05] "GET /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[09/Sep/2025 03:28:07] "GET /?next=/trainer/update_office_times/admin/ HTTP/1.1" 200 1419
+[09/Sep/2025 03:28:12] "POST /trainer/submit-session-feedback/?date=2025-09-09 HTTP/1.1" 302 0
+[09/Sep/2025 03:28:12] "GET /trainer/submit-session-feedback/?date=2025-09-09 HTTP/1.1" 200 4214
+[09/Sep/2025 03:28:37] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[09/Sep/2025 03:28:38] "GET /trainer/update_office_times/Ayisha%20Sheik/ HTTP/1.1" 200 5106
+[09/Sep/2025 03:28:41] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4302
+[09/Sep/2025 03:29:08] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5266
+[09/Sep/2025 03:29:56] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 302 0
+[09/Sep/2025 03:29:57] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5372
+[09/Sep/2025 03:30:05] "GET /trainer/submit-session-feedback/?date=2025-09-09 HTTP/1.1" 200 4302
+[09/Sep/2025 03:30:30] "POST /trainer/submit-session-feedback/?date=2025-09-09 HTTP/1.1" 302 0
+[09/Sep/2025 03:30:30] "GET /trainer/submit-session-feedback/?date=2025-09-09 HTTP/1.1" 200 4410
+[09/Sep/2025 03:30:49] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4946
+[09/Sep/2025 03:36:06] "GET /trainer/submit-session-feedback/?date=2025-08-12 HTTP/1.1" 200 4296
+[09/Sep/2025 03:36:07] "GET /static/css/custom.css HTTP/1.1" 404 1876
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[09/Sep/2025 03:36:08] "GET /favicon.ico HTTP/1.1" 404 3633
+[09/Sep/2025 03:36:17] "GET / HTTP/1.1" 302 0
+[09/Sep/2025 03:36:17] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[09/Sep/2025 03:36:18] "GET /trainer/ HTTP/1.1" 200 4313
+[09/Sep/2025 03:36:25] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 4212
+[09/Sep/2025 03:36:29] "GET / HTTP/1.1" 302 0
+[09/Sep/2025 03:36:29] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[09/Sep/2025 03:36:29] "GET /trainer/ HTTP/1.1" 200 4313
+/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 08, 2025 - 04:56:00
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: LM
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: HV
+Current logged in user: NH
+Current logged in user: NH
+Current logged in user: NH
+Current logged in user: NH
+Current logged in user: NH
+Current logged in user: SD
+Current logged in user: SD
+Current logged in user: SD
+Current logged in user: SD
+Current logged in user: SD
+Current logged in user: SD
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: KK
+Current logged in user: KK
+Current logged in user: KK
+Current logged in user: KK
+Current logged in user: KK
+Current logged in user: NH
+Current logged in user: NH
+Current logged in user: NH
+Current logged in user: NC
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: SD
+Current logged in user: SD
+Current logged in user: SD
+Current logged in user: SD
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: AY
+Current logged in user: MK
+Current logged in user: MK
+Watching for file changes with StatReloader
+Exception in thread django-main-thread:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "/usr/lib64/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/utils/autoreload.py", line 64, in wrapper
+    fn(*args, **kwargs)
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/management/commands/runserver.py", line 134, in inner_run
+    self.check(display_num_errors=True)
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/management/base.py", line 486, in check
+    all_issues = checks.run_checks(
+                 ^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/checks/registry.py", line 88, in run_checks
+    new_errors = check(app_configs=app_configs, databases=databases)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/checks/urls.py", line 16, in check_url_config
+    return check_resolver(resolver)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/checks/urls.py", line 26, in check_resolver
+    return check_method()
+           ^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/urls/resolvers.py", line 531, in check
+    for pattern in self.url_patterns:
+                   ^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/urls/resolvers.py", line 718, in url_patterns
+    patterns = getattr(self.urlconf_module, "urlpatterns", self.urlconf_module)
+                       ^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/urls/resolvers.py", line 711, in urlconf_module
+    return import_module(self.urlconf_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/devteam/trainer_platform/trainerPlatform/trainerPlatform/urls.py", line 17, in <module>
+    from trainer.views import custom_login
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/views.py", line 8, in <module>
+    from .forms import *
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py", line 32
+    date = forms.DateField(widget=forms.DateInput(attrs={'type':'date"}))
+                                                                ^
+SyntaxError: unterminated string literal (detected at line 32)
+/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+Performing system checks...
+
+Watching for file changes with StatReloader
+Exception in thread django-main-thread:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "/usr/lib64/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/utils/autoreload.py", line 64, in wrapper
+    fn(*args, **kwargs)
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/management/commands/runserver.py", line 134, in inner_run
+    self.check(display_num_errors=True)
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/management/base.py", line 486, in check
+    all_issues = checks.run_checks(
+                 ^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/checks/registry.py", line 88, in run_checks
+    new_errors = check(app_configs=app_configs, databases=databases)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/checks/urls.py", line 16, in check_url_config
+    return check_resolver(resolver)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/checks/urls.py", line 26, in check_resolver
+    return check_method()
+           ^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/urls/resolvers.py", line 531, in check
+    for pattern in self.url_patterns:
+                   ^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/urls/resolvers.py", line 718, in url_patterns
+    patterns = getattr(self.urlconf_module, "urlpatterns", self.urlconf_module)
+                       ^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/urls/resolvers.py", line 711, in urlconf_module
+    return import_module(self.urlconf_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/devteam/trainer_platform/trainerPlatform/trainerPlatform/urls.py", line 17, in <module>
+    from trainer.views import custom_login
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/views.py", line 8, in <module>
+    from .forms import *
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py", line 32
+    date = forms.DateField(widget=forms.DateInput(attrs={'type':'date"}))
+                                                                ^
+SyntaxError: unterminated string literal (detected at line 32)
+/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+Performing system checks...
+
+Watching for file changes with StatReloader
+Exception in thread django-main-thread:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "/usr/lib64/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/utils/autoreload.py", line 64, in wrapper
+    fn(*args, **kwargs)
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/management/commands/runserver.py", line 134, in inner_run
+    self.check(display_num_errors=True)
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/management/base.py", line 486, in check
+    all_issues = checks.run_checks(
+                 ^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/checks/registry.py", line 88, in run_checks
+    new_errors = check(app_configs=app_configs, databases=databases)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/checks/urls.py", line 16, in check_url_config
+    return check_resolver(resolver)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/checks/urls.py", line 26, in check_resolver
+    return check_method()
+           ^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/urls/resolvers.py", line 531, in check
+    for pattern in self.url_patterns:
+                   ^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/urls/resolvers.py", line 718, in url_patterns
+    patterns = getattr(self.urlconf_module, "urlpatterns", self.urlconf_module)
+                       ^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/urls/resolvers.py", line 711, in urlconf_module
+    return import_module(self.urlconf_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/devteam/trainer_platform/trainerPlatform/trainerPlatform/urls.py", line 17, in <module>
+    from trainer.views import custom_login
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/views.py", line 8, in <module>
+    from .forms import *
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py", line 32
+    date = forms.DateField(widget=forms.DateInput(attrs={'type':'date"}))
+                                                                ^
+SyntaxError: unterminated string literal (detected at line 32)
+/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+Performing system checks...
+
+Watching for file changes with StatReloader
+2025-09-09 04:10:21.329877: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:10:21.332754: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:10:21.343074: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757391021.360895 2423734 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757391021.366134 2423734 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:10:21.383820: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:10:23.235766: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:10:23
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Watching for file changes with StatReloader
+2025-09-09 04:10:29.062559: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:10:29.065230: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:10:29.074900: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757391029.091509 2423770 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757391029.096367 2423770 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:10:29.112820: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:10:30.832105: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[09/Sep/2025 04:10:39] "GET /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5789
+[09/Sep/2025 04:10:39] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[09/Sep/2025 04:11:10] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5512
+[09/Sep/2025 04:11:32] "POST /trainer/submit-session-feedback/?date=2025-09-08 HTTP/1.1" 200 5446
+[09/Sep/2025 04:11:38] "GET /trainer/ HTTP/1.1" 200 5603
+[09/Sep/2025 04:13:58] "GET / HTTP/1.1" 200 1419
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[09/Sep/2025 04:14:01] "GET /favicon.ico HTTP/1.1" 404 3633
+[09/Sep/2025 04:14:46] "POST / HTTP/1.1" 302 0
+[09/Sep/2025 04:14:46] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[09/Sep/2025 04:14:46] "GET /trainer/ HTTP/1.1" 200 3099
+[09/Sep/2025 04:14:46] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[09/Sep/2025 04:14:50] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14818
+[09/Sep/2025 04:14:52] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4946
+[09/Sep/2025 04:16:23] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[09/Sep/2025 04:16:23] "GET /trainer/update_office_times/Raveendran%20M/ HTTP/1.1" 200 5106
+[09/Sep/2025 04:16:27] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14684
+[09/Sep/2025 04:17:15] "GET / HTTP/1.1" 302 0
+[09/Sep/2025 04:17:15] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[09/Sep/2025 04:17:15] "GET /trainer/ HTTP/1.1" 200 3099
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[09/Sep/2025 04:17:15] "GET /favicon.ico HTTP/1.1" 404 3633
+[09/Sep/2025 04:17:19] "GET /trainer/ HTTP/1.1" 200 3099
+[09/Sep/2025 04:17:22] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 3990
+[09/Sep/2025 04:18:15] "GET /trainer/ HTTP/1.1" 200 3099
+[09/Sep/2025 04:18:16] "GET / HTTP/1.1" 302 0
+[09/Sep/2025 04:18:16] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[09/Sep/2025 04:18:16] "GET /trainer/ HTTP/1.1" 200 3099
+[09/Sep/2025 04:18:19] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15395
+[09/Sep/2025 04:18:30] "GET /trainer/update_office_times/ML/ HTTP/1.1" 200 4945
+[09/Sep/2025 04:18:35] "GET / HTTP/1.1" 302 0
+[09/Sep/2025 04:18:35] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[09/Sep/2025 04:18:35] "GET /trainer/ HTTP/1.1" 200 3099
+[09/Sep/2025 04:18:36] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15395
+[09/Sep/2025 04:18:37] "GET / HTTP/1.1" 200 1419
+Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+[09/Sep/2025 04:18:38] "GET /favicon.ico HTTP/1.1" 404 3633
+[09/Sep/2025 04:18:41] "POST / HTTP/1.1" 302 0
+[09/Sep/2025 04:18:41] "GET /trainer/redirect-after-login/ HTTP/1.1" 302 0
+[09/Sep/2025 04:18:41] "GET /trainer/pat-slot-summary/ HTTP/1.1" 200 3640
+[09/Sep/2025 04:18:41] "GET /static/css/custom.css HTTP/1.1" 404 1876
+[09/Sep/2025 04:18:41] "GET /trainer/update_office_times/ML/ HTTP/1.1" 200 4945
+[09/Sep/2025 04:18:46] "GET /trainer/update_office_times/ML/ HTTP/1.1" 200 4945
+[09/Sep/2025 04:19:05] "GET /trainer/pat-slot-summary/?start_date=2025-09-09&end_date=2025-09-09 HTTP/1.1" 200 3660
+[09/Sep/2025 04:19:51] "POST /trainer/update_office_times/ML/ HTTP/1.1" 302 0
+[09/Sep/2025 04:19:51] "GET /trainer/update_office_times/Mohd%20Luqman/ HTTP/1.1" 200 5105
+[09/Sep/2025 04:20:46] "POST /trainer/update_office_times/Mohd%20Luqman/ HTTP/1.1" 302 0
+[09/Sep/2025 04:20:47] "GET /trainer/update_office_times/Mohd%20Luqman/ HTTP/1.1" 200 5105
+[09/Sep/2025 04:21:14] "POST /trainer/update_office_times/Mohd%20Luqman/ HTTP/1.1" 302 0
+[09/Sep/2025 04:21:14] "GET /trainer/update_office_times/Mohd%20Luqman/ HTTP/1.1" 200 5105
+[09/Sep/2025 04:21:18] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 15127
+[09/Sep/2025 04:21:49] "GET /trainer/submit-session-feedback/?date=2025-09-06%20class= HTTP/1.1" 200 3990
+[09/Sep/2025 04:22:02] "GET /trainer/add_task/ HTTP/1.1" 200 2734
+/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:10:30
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: HV
+Current logged in user: ML
+Current logged in user: ML
+Watching for file changes with StatReloader
+2025-09-09 04:25:05.626701: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:25:05.629374: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:25:05.639095: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757391905.655628 2429935 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757391905.660502 2429935 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:25:05.676891: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:25:07.384044: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[09/Sep/2025 04:26:12] "GET / HTTP/1.1" 200 1419
+[09/Sep/2025 04:28:24] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4946
+/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:25:07
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Watching for file changes with StatReloader
+2025-09-09 04:28:32.589746: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:28:32.592497: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:28:32.603369: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757392112.622859 2431408 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757392112.628134 2431408 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:28:32.646560: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:28:34.406777: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[09/Sep/2025 04:28:45] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[09/Sep/2025 04:28:45] "GET /trainer/update_office_times/Raveendran%20M/ HTTP/1.1" 200 5106
+[09/Sep/2025 04:28:47] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14544
+[09/Sep/2025 04:28:56] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14544
+[09/Sep/2025 04:29:02] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14544
+/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:28:34
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Watching for file changes with StatReloader
+2025-09-09 04:29:16.340805: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:29:16.343558: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:29:16.353212: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757392156.369766 2431750 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757392156.374617 2431750 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:29:16.390898: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:29:18.114432: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[09/Sep/2025 04:33:35] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4946
+[09/Sep/2025 04:33:50] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[09/Sep/2025 04:33:50] "GET /trainer/update_office_times/Raveendran%20M/ HTTP/1.1" 200 5106
+[09/Sep/2025 04:33:52] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4946
+[09/Sep/2025 04:33:54] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14410
+[09/Sep/2025 04:33:59] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4946
+[09/Sep/2025 04:34:20] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[09/Sep/2025 04:34:20] "GET /trainer/update_office_times/Raveendran%20M/ HTTP/1.1" 200 5106
+[09/Sep/2025 04:34:45] "POST /trainer/update_office_times/Raveendran%20M/ HTTP/1.1" 302 0
+[09/Sep/2025 04:34:45] "GET /trainer/update_office_times/Raveendran%20M/ HTTP/1.1" 200 5106
+[09/Sep/2025 04:34:47] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14142
+[09/Sep/2025 04:34:50] "GET /trainer/update_office_times/admin/ HTTP/1.1" 200 4946
+[09/Sep/2025 04:35:10] "POST /trainer/update_office_times/admin/ HTTP/1.1" 302 0
+[09/Sep/2025 04:35:10] "GET /trainer/update_office_times/Raveendran%20M/ HTTP/1.1" 200 5106
+[09/Sep/2025 04:35:11] "GET /trainer/trainer/my-summary/ HTTP/1.1" 200 14008
+/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:29:18
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Watching for file changes with StatReloader
+2025-09-09 04:38:23.087515: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:38:23.090218: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:38:23.099927: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757392703.116600 2435570 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757392703.121508 2435570 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:38:23.137944: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:38:24.840967: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[09/Sep/2025 04:38:28] "GET /trainer/ HTTP/1.1" 200 5603
+Internal Server Error: /trainer/submit-session-feedback/
+Traceback (most recent call last):
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/contrib/auth/decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/views.py", line 534, in submit_session_feedback
+    form = TrainerSessionFeedbackForm(trainer, initial = {'date':selected_date},batches=valid_batches)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py", line 41, in __init__
+    self.fields['course_event'].choices = [(b.course_event,b.course_event) for b in valid_batches]
+                                            ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'course_event'
+ERROR:django.request:Internal Server Error: /trainer/submit-session-feedback/
+Traceback (most recent call last):
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/django/contrib/auth/decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/views.py", line 534, in submit_session_feedback
+    form = TrainerSessionFeedbackForm(trainer, initial = {'date':selected_date},batches=valid_batches)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py", line 41, in __init__
+    self.fields['course_event'].choices = [(b.course_event,b.course_event) for b in valid_batches]
+                                            ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'course_event'
+[09/Sep/2025 04:38:31] "GET /trainer/submit-session-feedback/ HTTP/1.1" 500 79004
+/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:38:24
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Current logged in user: HV
+Watching for file changes with StatReloader
+2025-09-09 04:42:36.259047: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:42:36.261744: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:42:36.271527: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757392956.288676 2437350 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757392956.293718 2437350 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:42:36.310653: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:42:38.098126: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:42:38
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Watching for file changes with StatReloader
+2025-09-09 04:42:52.101086: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:42:52.103866: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:42:52.113553: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757392972.130017 2437483 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757392972.134960 2437483 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:42:52.151278: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:42:53.858718: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:42:53
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Watching for file changes with StatReloader
+2025-09-09 04:43:02.713295: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:43:02.715951: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:43:02.725692: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757392982.742347 2437545 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757392982.747279 2437545 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:43:02.763651: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:43:04.473888: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:43:04
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Watching for file changes with StatReloader
+2025-09-09 04:43:08.369621: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:43:08.372365: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:43:08.382353: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757392988.399857 2437621 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757392988.404988 2437621 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:43:08.421964: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:43:10.229361: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+INFO:django.utils.autoreload:/home/devteam/trainer_platform/trainerPlatform/trainer/forms.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+September 09, 2025 - 04:43:10
+Django version 5.1.5, using settings 'trainerPlatform.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+Watching for file changes with StatReloader
+2025-09-09 04:43:40.731232: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:43:40.733989: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2025-09-09 04:43:40.744132: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1757393020.761523 2437875 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1757393020.766603 2437875 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-09-09 04:43:40.783558: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/devteam/trainer_platform/env/lib64/python3.12/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2025-09-09 04:43:42.610660: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:152] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[09/Sep/2025 04:45:01] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5446
+[09/Sep/2025 04:45:05] "GET /trainer/ HTTP/1.1" 200 5603
+[09/Sep/2025 04:45:07] "GET /trainer/submit-session-feedback/ HTTP/1.1" 200 5446

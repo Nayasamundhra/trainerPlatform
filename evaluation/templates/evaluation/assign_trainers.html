@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-4">
+  <h2 class="mb-4">Assign Trainers to Review the Evaluated Projects</h2>
+
+  <form method="POST">
+    {% csrf_token %}
+    {% if submissions %}
+    <table class="table table-bordered table-striped">
+      <thead class="table-primary">
+        <tr>
+          <th>Team ID</th>
+          <th>Project ID</th>
+          <th>Drive Link</th>
+          <th>Select Trainer</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for s in submissions %}
+        <tr>
+          <td>{{ s.team_id }}</td>
+          <td>{{ s.project.project_code }}</td>
+          <td><a href="{{ s.drive_link }}" target="_blank">Open Link</a></td>
+          <td>
+            <select name="trainer_{{ s.id }}" class="form-select">
+              <option value="">-- Select Trainer --</option>
+              {% for t in trainers %}
+                <option value="{{ t.id }}">{{ t.code_name }}</option>
+              {% endfor %}
+            </select>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <div class="text-end mt-3">
+      <button type="submit" class="btn btn-success">Assign Selected Trainers</button>
+    </div>
+    {% else %}
+      <p>No evaluated projects pending trainer assignment.</p>
+    {% endif %}
+  </form>
+</div>
+{% endblock %}
+

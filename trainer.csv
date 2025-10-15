@@ -1,0 +1,48 @@
+name,code_name,email_id,courses,tasks_applicable,reporting_manager
+Kalpana Kadirvel,KK,kalpana@datamites.com,"CDS, CDA",None,Deepak
+Nikhil Hegde,NH,nikhil@datamites.com,"CDS, CDA",None,Deepak
+Nisarg Nikhil,NN,nisarg@datamites.com,"CDS, AIE",None,Deepak
+Dhuha Rashid,DR,dhuha.rashid@datamites.com,"CDS, CDA, AIE",None,NH
+Nikhil Reddy,NR,nikhil.reddy@datamites.com,"CDA, CDA, CDE",None,NH
+Siya Sardesai,SD,siya.sardesai@datamites.com,"CDS, CPyD",None,NH
+Mohd Kareemullah,MK,mohammed.kareemullah@datamites.com,"CDS, CPyD",None,NH
+Rahul Pund,RP,rahul.pund@datamites.com,"CDS, CDA, CDE",None,KK
+Prashant Singh,PS,prashant.singh@rubixe.com,"CDS, AIE",None,RP
+Abhishek Naskar,AN,abhishek.naskar@rubixe.com,CDS,None,RP
+Vivek CP,VV,vivek.cp@skillfloor.com,CDS,None,NH
+Likitha M,LM,likitha.m@skillfloor.com,"CDA, CDS",None,KK
+Raveendran M,RM,raveendran.m@skillfloor.com,CDS,None,HB
+Snegha R,SR,snegha.r@skillfloor.com,CDS,None,HB
+Hemanth SB,HB,hemanth.sb@skillfloor.com,CDS,None,KK
+Kuldeep Tiwari,KT,kuldeep.tiwari@skillfloor.com,CDS,None,NH
+Shahul Hameed,SH,shahul.s@skillfloor.com,CDS,None,KK
+Yukta VL,YK,yukta.vl@skillfloor.com,CDS,None,KK
+Haritha VVSS,HV,haritha.vvss@skillfloor.com,CDS,None,KK
+Mohd Luqman,ML,mohammed.luqman@skillfloor.com,"CDS,CDA",None,HB
+Meraj Sheikh,MS,meraj.sheikh@skillfloor.com,"CDS,AI",None,VV
+Nasir Hussain,NU,nasir.hussain@skillfloor.com,CDS,None,DR
+Syed Thasnim Fathima,SF,fathima@skillogic.com,CEH,None,Deepak
+Syed Akbar,SA,akbar@skillogic.com,"CEH, CDM",None,SF
+Surya S,SU,surya.sadanala@skillogic.com,CEH,None,SF
+Puneet Kumar,PK,puneeth@eflot.com,Digital Marketing,None,Deepak
+Ayisha Sheik,AY,shaik.ayisha@skillfloor.com,CPD,None,KK
+Rahul V,RV,rahul.v@skillfloor.com,CDS,None,HV
+Salmani Praveen,SL,salmani.praveena@skillfloor.com,CDS,None,HV
+Shreyash Prajapati,SP,shreyash.prajapati@skillfloor.com,CDS,None,RP
+Sapana S,SS,sapna.sonawane@skillfloor.com,CDS,None,RP
+Rabana B,RB,,,None,RP
+Trupti Irakal,TI,trupti.irakal@skillfloor.com,,None,RP
+Upendra Gummilla,UG,gummilla.upendra@skillfloor.com,,None,VV
+Priyanga PG,PG,priyanga.g@skillfloor.com,,None,ML
+Shahid Khan,SK,shahid.khan@skillfloor.com,,None,DR
+Samson,,samson.raju@skillfloor.com,,None,SF
+Shreya RM,SM,shreya.rm@skillogic.com,,None,SF
+Pugazhenthi,PU,puhazhenthi.v@skillogic.com,,None,SF
+Harshavardhan,HN,harshvardhan.buddala@skillogic.com,,None,SF
+Mihir,MR,mihir.malviya@skillfloor.com,,None,SF
+Yogita,YP,yogita.patil@skillfloor.com,,None,KK
+Nikitha CM,NC,nikitha07cm@gmail.com,,None,KK
+Sakir Mansuri,SN,sakir.mansuri@skillfloor.com,,None,RP	
+Kuldeep Tiwari,KT,kuldeep.tiwari@skillfloor.com,,None,NH
+Priyanga,PG,priyanga.g@skillfloor.com,,None,ML
+

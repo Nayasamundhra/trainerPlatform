@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block title %}Assign Youtube Recording{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1>Assign Youtube Recording</h1>
+
+    <div class="row">
+        <!-- LEFT: Manual Assignment Form -->
+        <div class="col-md-6">
+            <form method="POST" enctype="multipart/form-data">
+                {% csrf_token %}
+
+                <h4>🎯 Manual Assignment</h4>
+
+                <div class="mb-3">
+                    <label for="trainer_id" class="form-label">Trainer</label>
+                    <select name="trainer_id" id="trainer_id" class="form-select" required>
+                        {% for trainer in trainers %}
+                        <option value="{{ trainer.id }}">{{ trainer.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label for="topic" class="form-label">Topic</label>
+                    <input type="text" name="topic" id="topic" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="assignment_date" class="form-label">Assignment Date</label>
+                    <input type="date" name="assignment_date" id="assignment_date" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="expected_end_date" class="form-label">Expected End Date</label>
+                    <input type="date" name="expected_end_date" id="expected_end_date" class="form-control" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Assign Recording</button>
+            </form>
+        </div>
+
+        <!-- RIGHT: CSV Upload Section -->
+        <div class="col-md-6">
+            <form method="POST" enctype="multipart/form-data">
+                {% csrf_token %}
+
+                <h4>📥 Bulk Assign via CSV</h4>
+
+                <div class="mb-3">
+                    <label for="csv_file" class="form-label">Upload CSV File</label>
+                    <input type="file" name="csv_file" id="csv_file" class="form-control" accept=".csv" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">CSV Format Guide</label>
+                    <textarea class="form-control" rows="6" readonly>
+trainer_code_name,topic,assignment_date,expected_end_date,upload_status,submission_status
+john_doe,Intro to Python,2025-07-10,2025-07-15,Review Pending,Pending
+                    </textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Upload CSV</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Messages -->
+    {% if messages %}
+    <div class="mt-4">
+        {% for message in messages %}
+        <div class="alert alert-{{ message.tags }}">{{ message }}</div>
+        {% endfor %}
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

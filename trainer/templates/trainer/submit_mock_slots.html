@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Mock Interview Slot Submission - {{ trainer_name }}</h2>
+{% if messages %}
+  {% for message in messages %}
+    <div class="alert {% if message.tags %}alert-{{ message.tags }}{% else %}alert-info{% endif %}" role="alert">{{ message }}</div>
+  {% endfor %}
+{% endif %}
+    
+<form method="POST">
+    {% csrf_token %}
+    {% if form.non_field_errors %}
+      <div class="alert alert-danger">{{ form.non_field_errors }}</div>
+    {% endif %}
+
+    <p>{{ form.day.label_tag }} {{ form.day }}</p>
+    <p>{{ form.time.label_tag }} {{ form.time }}</p>
+    <button type="submit" class="btn btn-primary">Add Slot</button>
+</form>
+
+<h3>Submitted Slots:</h3>
+<ul class="list-group">
+  {% for slot in slots %}
+    <li class="list-group-item d-flex justify-content-between align-items-center">
+     {{ slot.slot_date|date:"l, M jS Y" }} at {{ slot.time }}
+     <a href="?delete_slot={{ slot.id }}" class="btn btn-primary"
+        onclick="return confirm('Are you sure, you want to delete this slot?');">Delete</a> 
+    </li>
+  {% empty %}
+    <li class="list-group-item">No slots submitted yet.</li>
+  {% endfor %}
+</ul>
+
+<p><strong>Total Slots:</strong> {{ slot_count }}</p>
+{% endblock %}

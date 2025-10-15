@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}Update Office Times{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-body">
+        <h1>Welcome, {{ trainer }}</h1>
+
+        {% if messages %}
+            <div class="alert alert-info">
+                {% for message in messages %}
+                    <p>{{ message }}</p>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        <form method="post">
+            {% csrf_token %}
+            
+            <!-- Render each field using Django form rendering -->
+            <div class="mb-3">
+                <label for="date" class="form-label">Date</label>
+                {{ form.date }}  <!-- This will now render the date picker -->
+            </div>
+
+            <div class="mb-3">
+                <label for="login_time" class="form-label">Login Time</label>
+                {{ form.login_time }}  <!-- Login time field rendered by Django form -->
+            </div>
+
+            <div class="mb-3">
+                <label for="logout_time" class="form-label">Logout Time</label>
+                {{ form.logout_time }}  <!-- Logout time field rendered by Django form -->
+            </div>
+
+            <div class="mb-3">
+                <label for="leave_type" class="form-label">Leave Type</label>
+                {{ form.leave_type }}  <!-- Leave type dropdown rendered by Django form -->
+            </div>
+
+            <button type="submit" class="btn btn-primary">Update</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
+
+

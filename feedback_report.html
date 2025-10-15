@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Feedback Report</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Top Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+        <!-- Brand always visible -->
+        <span class="navbar-brand mb-0 h1">Trainer Platform</span>
+
+        <div class="ms-auto">
+            <!-- POST logout form (no 405) -->
+            <form method="POST" action="{% url 'logout' %}" class="d-inline">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-outline-light btn-sm">Logout</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<main class="container-fluid py-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-11">
+            <h2>Student Feedback Report</h2>
+
+            <!-- Filters -->
+            <form method="get" class="row g-3 align-items-center mb-4">
+                <div class="col-auto">
+                    <label for="start_date" class="col-form-label">Start Date:</label>
+                </div>
+                <div class="col-auto">
+                    <input type="date" id="start_date" name="start_date"
+                           class="form-control form-control-sm"
+                           value="{{ start_date|date:'Y-m-d' }}">
+                </div>
+
+                <div class="col-auto">
+                    <label for="end_date" class="col-form-label">End Date:</label>
+                </div>
+                <div class="col-auto">
+                    <input type="date" id="end_date" name="end_date"
+                           class="form-control form-control-sm"
+                           value="{{ end_date|date:'Y-m-d' }}">
+                </div>
+
+                <div class="col-auto">
+                    <label for="trainer" class="col-form-label">Trainer:</label>
+                </div>
+                <div class="col-auto">
+                    <select id="trainer" name="trainer" class="form-select form-select-sm">
+                        <option value="all" {% if selected_trainer == "all" %}selected{% endif %}>All Trainers</option>
+                        {% for trainer in all_trainers %}
+                          <option value="{{ trainer.id }}"
+                                  {% if trainer.id|stringformat:"s" == selected_trainer %}selected{% endif %}>
+                              {{ trainer.name }} ({{ trainer.code_name }})
+                          </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="col-auto">
+                    <button type="submit" class="btn btn-primary btn-sm">Filter</button>
+                </div>
+
+                <div class="col-auto">
+                    <a href="{% url 'export_feedback_report_csv' %}?start_date={{ start_date|date:'Y-m-d' }}&end_date={{ end_date|date:'Y-m-d' }}&trainer={{ selected_trainer }}"
+                       class="btn btn-outline-primary btn-sm">Export CSV</a>
+                </div>
+            </form>
+
+            <!-- Feedback Table -->
+            {% if feedbacks %}
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Submitted At</th>
+                                <th>Trainer</th>
+                                <th>Bundle Event</th>
+                                <th>Course Event</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Rating</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for f in feedbacks %}
+                              <tr>
+                                <td>{{ f.submitted_at }}</td>
+                                <td>{{ f.trainer.name }} <span class="text-muted">({{ f.trainer.code_name }})</span></td>
+                                <td>{{ f.bundle_event }}</td>
+                                <td>{{ f.course_event }}</td>
+                                <td>{{ f.email }}</td>
+                                <td>{{ f.phone }}</td>
+                                <td>{{ f.rating }}</td>
+                              </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            {% else %}
+                <div class="mt-3 px-4 py-2 rounded text-white" style="background-color:#007bff;">
+                    No feedback found for the selected filters.
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Project Status Assignment Summary</h2>
+<a href="?export=csv" class="btn btn-primary">Export to CSV</a>
+<table class="table table-bordered mt-3">
+    <thead>
+        <tr>
+            <th>Date</th><th>Trainer</th><th>Account</th><th>Meeting Link</th>
+            <th>Password</th><th>8AM</th><th>3PM</th><th>9PM</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for s in statuses %}
+        <tr>
+            <td>{{ s.date }}</td>
+            <td>{{ s.trainer.name }}</td>
+            <td>{{ s.account }}</td>
+            <td><a href="{{ s.meeting_link }}" target="_blank">Link</a></td>
+            <td>{{ s.password }}</td>
+            <td>{{ s.status_8am }}</td>
+            <td>{{ s.status_3pm }}</td>
+            <td>{{ s.status_9pm }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

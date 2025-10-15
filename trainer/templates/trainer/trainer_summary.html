@@ -1,0 +1,127 @@
+{% extends 'base.html' %}
+{% block title %}My Summary{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">My Monthly Summary – {{ month_name }} {{ year }}</h2>
+
+<!-- trainer dropdown -->
+{% if team_trainers|length > 1 %}
+  <form method="get" class="mb-3">
+    <label for="trainer" class="form-label fw-semibold">Select Trainer:</label>
+    <select name="trainer" id="trainer" class="form-select w-auto d-inline-block" onchange="this.form.submit()">
+      {% for t in team_trainers %}
+        <option value="{{ t.code_name }}" {% if t.code_name == selected_trainer.code_name %}selected{% endif %}>
+          {{ t.name }}
+        </option>
+      {% endfor %}
+    </select>
+    <noscript><button type="submit" class="btn btn-sm btn-primary">Go</button></noscript>
+  </form>
+{% endif %}
+
+<!-- legend -->
+<div class="mb-3 small">
+  <span class="badge text-bg-success">Present</span>
+  <span class="badge text-bg-info">Leave / WFH / Half Day</span>
+  <span class="badge text-bg-danger">Not Marked / LOP</span>
+</div>
+
+<!-- calendar table -->
+<table class="table table-bordered text-center align-middle">
+  <thead class="table-light">
+    <tr>
+      <th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th>
+      <th>Fri</th><th>Sat</th><th>Sun</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for week in rows %}
+    <tr>
+      {% for day in week %}
+          {% if day %}
+          {% if day.date > today %}
+            <td class="day-cell">
+          {% elif day.leave_type == "present" %}
+            <td class="bg-success-subtle text-success-emphasis day-cell">
+          {% elif day.leave_type == "lop" or day.leave_type == "not_marked" or day.leave_type == "none" %}
+            <td class="bg-danger-subtle text-danger-emphasis day-cell">
+          {% else %}
+            <td class="bg-info-subtle text-info-emphasis day-cell">
+          {% endif %}
+              <div class="fw-semibold">{{ day.date.day }}</div>
+              {% if day.date <= today %}
+              <div class="small">
+                {% if day.leave_type == "present" %}
+                  Present
+                {% elif day.leave_type == "not_marked" or day.leave_type == "none" %}
+                  {% if selected_trainer.code_name == logged_in_trainer %}
+                    <a href="{%url 'update_office_times' selected_trainer.code_name %}" class="text-danger text-decoration-underline">Not Marked</a>
+                  {% else %}
+                    Not Marked
+                  {% endif %}
+                {% elif day.leave_type == "lop" %}
+                  LOP
+                {% else %}
+                  {{ day.leave_type|title }}
+                {% endif %}
+              </div>
+              <div class="mt-1">
+                {% if selected_trainer.code_name == logged_in_trainer and day.feedback_count == 0 %}
+                  <a href="{% url 'submit_session_feedback' %}?date={{ day.date|date:'Y-m-d' }} class="badge text-bg-secondary text-decoration-underline">0 Updates</a>
+                {% else %}
+                  <span class="badge text-bg-secondary">{{ day.feedback_count }} Updates</span>                
+                {% endif %}
+              {% endif %}   
+                {% if day.slot_count > 0 %}
+                  <span class="badge text-bg-secondary">{{ day.slot_count }} Slots</span>
+                {% endif %}
+              </div>
+            </td>
+        {% else %}
+          <td></td>
+        {% endif %}
+      {% endfor %}
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<!-- inline CSS for soft pastel-style colors -->
+<style>
+  .day-cell {
+    height: 120px;
+    border-color: rgba(0,0,0,0.05) !important;
+  }
+
+  /* Soft cooler pastel tones */
+  .bg-success-subtle {
+    background-color: #e0f8e9 !important; /* pastel mint green */
+  }
+  .text-success-emphasis {
+    color: #2e7d32 !important;
+  }
+
+  .bg-danger-subtle {
+    background-color: #ffe3e3 !important; /* pastel coral pink */
+  }
+  .text-danger-emphasis {
+    color: #c62828 !important;
+  }
+
+  .bg-info-subtle {
+    background-color: #e2f0fb !important; /* pastel sky blue */
+  }
+  .text-info-emphasis {
+    color: #0277bd !important;
+  }
+
+  /* Optional: soften the secondary badge */
+  .badge.text-bg-secondary {
+    background-color: #f0f0f0 !important;
+    color: #333 !important;
+  }
+</style>
+
+{% endblock %}
+

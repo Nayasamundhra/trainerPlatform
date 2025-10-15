@@ -1,0 +1,10 @@
+from django.db import models
+
+class Batch(models.Model):
+    batch_name = models.CharField(max_length=255)
+    webinar_id = models.CharField(max_length=100 , null = True)  # Assuming webinar_id has a max length of 100
+    zoom_poll = models.TextField(blank=True, null=True)  # Optional field
+    zoom_link=models.URLField()
+    def __str__(self):
+        return self.batch_name
+class PollData(model

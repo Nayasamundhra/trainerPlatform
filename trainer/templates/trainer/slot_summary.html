@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Trainer Slot Summary (Admin View)</h2>
+
+<!-- Date range filter -->
+<form method="get" class="mb-3">
+  <label for="start_date"><strong>Start Date:</strong></label>
+  <input type="date" id="start_date" name="start_date" value="{{ start_date }}" class="form-control d-inline w-auto mx-2" />
+
+  <label for="end_date"><strong>End Date:</strong></label>
+  <input type="date" id="end_date" name="end_date" value="{{ end_date }}" class="form-control d-inline w-auto mx-2" />
+
+  <button type="submit" class="btn btn-primary">Filter</button>
+</form>
+
+<!-- Export Buttons -->
+<div class="mb-4">
+  <form method="get" action="{% url 'export_slot_summary_csv' %}" style="display:inline;">
+    {% if start_date %}
+      <input type="hidden" name="start_date" value="{{ start_date }}">
+    {% endif %}
+    {% if end_date %}
+      <input type="hidden" name="end_date" value="{{ end_date }}">
+    {% endif %}
+    <button type="submit" class="btn btn-primary">Export Slot Summary</button>
+  </form>
+
+  <form method="get" action="{% url 'export_no_slots_csv' %}" style="display:inline; margin-left:10px;">
+    {% if start_date %}
+      <input type="hidden" name="start_date" value="{{ start_date }}">
+    {% endif %}
+    {% if end_date %}
+      <input type="hidden" name="end_date" value="{{ end_date }}">
+    {% endif %}
+    <button type="submit" class="btn btn-primary">Export Trainers with No Slots</button>
+  </form>
+</div>
+
+<!-- Summary Table -->
+<table border="1" cellpadding="8">
+  <tr>
+    <th>Trainer</th>
+    <th>Slot Count</th>
+    <th>Submitted Slots</th>
+  </tr>
+  {% for entry in summary %}
+    <tr>
+      <td>{{ entry.code_name }}</td>
+      <td>{{ entry.slot_count }}</td>
+      <td>
+        <ul>
+          {% for slot in entry.slots %}
+            <li>{{ slot.day }} {{ slot.time }} ({{ slot.slot_date }})</li>
+          {% endfor %}
+        </ul>
+      </td>
+    </tr>
+  {% endfor %}
+</table>
+{% endblock %}

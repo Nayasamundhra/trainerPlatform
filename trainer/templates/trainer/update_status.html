@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="text-3xl font-semibold mb-6">Update Status</h2>
+
+<form method="POST" class="space-y-4 bg-white p-6 rounded shadow">
+    {% csrf_token %}
+    {{ task_form.as_p }}
+    <button type="submit" name="task_form" class="px-4 py-2 bg-green-600 text-white rounded">Update Task Status</button>
+</form>
+
+<form method="POST" class="space-y-4 bg-white p-6 rounded shadow mt-6">
+    {% csrf_token %}
+    {{ recording_form.as_p }}
+    <button type="submit" name="recording_form" class="px-4 py-2 bg-green-600 text-white rounded">Update Recording Status</button>
+</form>
+{% endblock %}

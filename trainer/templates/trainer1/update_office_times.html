@@ -1,0 +1,36 @@
+<!-- update_office_times.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Office Times</title>
+</head>
+<body>
+    <h1>Welcome, {{ trainer }}</h1>
+
+    <!-- Display success message if any -->
+    {% if messages %}
+        <div class="messages">
+            {% for message in messages %}
+                <p class="message">{{ message }}</p>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <!-- Office Times Form -->
+    <form method="POST" action="{% url 'update_office_times' trainer_name=trainer %}">
+        {% csrf_token %}
+        <label for="login_time">Login Time:</label>
+        <input type="time" name="login_time" id="login_time" value="{{ office_times.login_time|time:"H:i" }}" required><br><br>
+
+        <label for="logout_time">Logout Time:</label>
+        <input type="time" name="logout_time" id="logout_time" value="{{ office_times.logout_time|time:"H:i" }}" required><br><br>
+
+        <label for="date">Date:</label>
+        <input type="date" name="date" id="date" value="{{ office_times.date|date:"Y-m-d" }}" required><br><br>
+
+        <button type="submit">Update Times</button>
+    </form>
+</body>
+</html>

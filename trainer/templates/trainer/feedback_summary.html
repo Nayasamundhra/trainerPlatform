@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h2>Feedback Summary</h2>
+
+  <form method="get" action="">
+    <div class="row mb-3">
+
+      <!-- Start Date -->
+      <div class="col-auto">
+        <label for="start_date" class="col-form-label">Start Date:</label>
+      </div>
+      <div class="col-auto">
+        <input type="date" id="start_date" name="start_date" class="form-control"
+               value="{{ start_date|date:'Y-m-d' }}">
+      </div>
+
+      <!-- End Date -->
+      <div class="col-auto">
+        <label for="end_date" class="col-form-label">End Date:</label>
+      </div>
+      <div class="col-auto">
+        <input type="date" id="end_date" name="end_date" class="form-control"
+               value="{{ end_date|date:'Y-m-d' }}">
+      </div>
+
+      <!-- Trainer Dropdown -->
+      <div class="col-auto">
+        <label for="trainer" class="col-form-label">Trainer:</label>
+      </div>
+      <div class="col-auto">
+        <select id="trainer" name="trainer" class="form-select">
+          <option value="all">All Trainers</option>
+          {% for trainer in all_trainers %}
+            <option value="{{ trainer.id }}"
+              {% if trainer.id|stringformat:"s" == selected_trainer %}selected{% endif %}>
+              {{ trainer.name }} ({{ trainer.code_name }})
+            </option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="col-auto">
+        <button type="submit" class="btn btn-primary">View Feedback</button>
+      </div>
+    </div>
+  </form>
+
+  {% if feedback_entries %}
+    <div class="mb-3">
+      <a href="{% url 'export_feedback_summary_csv' %}?start_date={{ start_date|date:'Y-m-d' }}&end_date={{ end_date|date:'Y-m-d' }}&trainer={{ selected_trainer }}"
+         class="btn btn-primary">Export Feedback CSV</a>
+
+      <a href="{% url 'export_missing_feedbacks_csv' %}?start_date={{ start_date|date:'Y-m-d' }}&end_date={{ end_date|date:'Y-m-d' }}&trainer={{ selected_trainer }}"
+         class="btn btn-primary">Export Missing Feedbacks CSV</a>
+    </div>
+  {% endif %}
+
+  <table class="table table-bordered">
+    <thead class="table-light">
+      <tr>
+        <th>Date</th>
+        <th>Trainer</th>
+        <th>Course Event</th>
+        <th>Started On Time</th>
+        <th>Attendees</th>
+        <th>Low Ratings</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for entry in feedback_entries %}
+        <tr>
+          <td>{{ entry.date }}</td>
+          <td>{{ entry.trainer.code_name }}</td>
+          <td>{{ entry.course_event }}</td>
+          <td>{{ entry.on_time|yesno:"Yes,No" }}</td>
+          <td>{{ entry.attendees }}</td>
+          <td>{{ entry.low_ratings }}</td>
+        </tr>
+      {% empty %}
+        <tr>
+          <td colspan="6">No feedback found for this filter.</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endblock %}
+
